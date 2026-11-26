@@ -244,6 +244,9 @@ COPIAS = [
     # Hoja completa (tokens + clases del manual) para páginas sueltas: landings y kits
     (RAIZ / "tokens/becoach.css", PLAT / "packages/tokens/becoach-manual.css"),
     (RAIZ / "tokens/tokens.json", PLAT / "packages/tokens/tokens.json"),
+    # Consola: isotipo oficial (blanco en el riel oscuro, azul en la entrada)
+    (SVG / "isotipo-azul.svg", OD / "becoach-flujos/panel/public/marca/isotipo-azul.svg"),
+    (SVG / "isotipo-blanco.svg", OD / "becoach-flujos/panel/public/marca/isotipo-blanco.svg"),
     # Tabla de migración v1 → v2 que usa el constructor de clases
     (RAIZ / "scripts/migrar_v1.py", OD / "becoach-masterclasses/becoach-clases/scripts/migrar_v1.py"),
 ]
