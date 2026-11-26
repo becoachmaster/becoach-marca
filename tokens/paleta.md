@@ -1,5 +1,5 @@
 <!-- Generado por scripts/construir.py desde tokens/tokens.json. No lo edites a mano. -->
-# Paleta BeCoach (manual v2.1)
+# Paleta BeCoach (manual v2.2)
 
 Manual completo: https://marca.becoach.pro · tokens: https://marca.becoach.pro/tokens/tokens.json
 
@@ -39,5 +39,20 @@ Manual completo: https://marca.becoach.pro · tokens: https://marca.becoach.pro/
 | `exito` | `#1E7A4C` | `—` | Solo en la plataforma y formularios: confirmaciones. 5.3:1 sobre blanco. Siempre con ícono o texto, no solo color. |
 | `alerta` | `#A35F00` | `—` | Solo en la plataforma y formularios: advertencias. 5.0:1 sobre blanco. Siempre con ícono o texto. |
 | `error` | `#B3261E` | `—` | Solo en la plataforma y formularios: errores. 6.5:1 sobre blanco. Nunca cerca de la Brasa como decoración. |
+| `dato-azul` | `#3366CC` | `#7BA4F2` | Serie 1 de los gráficos (azul datos). Color plano solo para líneas y puntos; barras y áreas van con su degradado dato-azul-alto → dato-azul-bajo. En oscuro sube a #7BA4F2. |
+| `dato-azul-alto` | `#4A80E4` | `#7BA4F2` | Inicio del degradado de la serie azul (barras, segmentos, áreas, celdas). |
+| `dato-azul-bajo` | `#2852B0` | `#4A7BE0` | Final del degradado de la serie azul. |
+| `dato-brasa` | `#FF5A1F` | `—` | La serie que importa en un gráfico (el foco). Igual en claro y en oscuro. Plano solo en detalles que deben romper el patrón: tendencia, punto foco, meta. |
+| `dato-brasa-alto` | `#FF7A45` | `—` | Inicio del degradado de la serie Brasa. |
+| `dato-brasa-bajo` | `#F04E14` | `—` | Final del degradado de la serie Brasa. |
+| `dato-turquesa` | `#1D9A8A` | `#3CC6B1` | Serie 3 de los gráficos. Máximo tres series: con más, agrupa en «Otros» o divide el gráfico. En oscuro sube a #3CC6B1. |
+| `dato-turquesa-alto` | `#1FA38F` | `#3CC6B1` | Inicio del degradado de la serie turquesa. |
+| `dato-turquesa-bajo` | `#167E70` | `#21A28F` | Final del degradado de la serie turquesa. |
+| `dato-escala-0` | `#E8EDF4` | `#24345E` | Escala secuencial (mapa de calor), paso más bajo. Texto encima en tinta (claro) o blanco (oscuro). |
+| `dato-escala-1` | `#C3D0E6` | `#2E4A86` | Escala secuencial, paso 1. |
+| `dato-escala-2` | `#8EA8D6` | `#3A62B0` | Escala secuencial, paso 2. |
+| `dato-escala-3` | `#5B82C8` | `#4A7BE0` | Escala secuencial, paso 3. Texto encima en tinta (claro) o blanco (oscuro). |
+| `dato-escala-4` | `#3366CC` | `#7BA4F2` | Escala secuencial, paso 4. Texto encima en blanco (claro) o tinta (oscuro). |
+| `dato-escala-5` | `#1E2A4E` | `#C2D4F8` | Escala secuencial, paso más alto. En oscuro la escala va de oscuro a claro: el valor más alto siempre es el que más resalta. |
 
 Reglas: logo azul (blanco sobre oscuro), nunca en Brasa · un solo foco Brasa por pieza · degradados de dos tonos de la misma familia · texto sobre Brasa en tinta, nunca blanco · contraste 4.5:1.

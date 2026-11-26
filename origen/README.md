@@ -1,6 +1,6 @@
 # BeCoach
 
-Manual de marca de BeCoach (Arquitectura del Ser), versión 2.1, vigente desde el 2026-11-26. La marca pasa de los tonos tierra y café al **azul**, y mantiene la **Brasa** (el naranja) como color del foco. Su estilo es Mac limpio: superficies claras, bordes finos, sombras suaves y mucho aire.
+Manual de marca de BeCoach (Arquitectura del Ser), versión 2.2, vigente desde el 2026-11-26. La marca pasa de los tonos tierra y café al **azul**, y mantiene la **Brasa** (el naranja) como color del foco. Su estilo es Mac limpio: superficies claras, bordes finos, sombras suaves y mucho aire.
 
 Aplica a todo lo que sale con la marca: clases en vivo, videos, reels, landing pages, la plataforma app.becoach.pro, papelería y merch. El manual va de lo básico a lo complejo, y cada aplicación tiene su ejemplo en vivo en «Componentes».
 
@@ -108,6 +108,7 @@ En una pieza, el **60 %** es azul o nube (el fondo), el **30 %** son blancos y c
 - El azul luz se suma como brillo radial suave: es la misma familia y no cuenta como segundo color.
 - **Nunca** se mezclan familias (azul con Brasa, azul con morado), nunca hay más de dos tonos por degradado y nunca se saltan pasos (azul noche → azul hielo).
 - La Brasa se acerca al azul solo como **halo** detrás del elemento foco, no dentro del fondo.
+- En los gráficos, cada serie lleva el degradado de su propio color (ver «Gráficos y datos»).
 
 ### Combinaciones prohibidas
 
@@ -164,8 +165,29 @@ En web, el cuerpo va a 17 px; en impresos, a 10.5–11 pt. El mínimo es de 24 p
 | `brasa` | El foco relleno; el texto encima va en tinta |
 | `foco` | Se suma a `cristal` o `claro`: borde y halo Brasa |
 | `baldosa` | Fondo de un ícono |
+| `vidrio` | Cristal desenfocado: deja ver, borroso, lo que hay detrás |
 
 Los radios son de 28 px en tarjetas de diapositiva (el máximo), 20 px en paneles y 12 px en botones y campos. Las sombras son suaves, siempre del lado de abajo. Nada de texturas, patrones de fondo, bordes de color a un lado ni sombras duras.
+
+**Vidrio.** Se usa cuando detrás hay algo que vale la pena desenfocar: una foto, una ilustración o una imagen de fondo. También en las tarjetas que contienen gráficos sobre fondo azul. Sobre un fondo liso se ve igual que una tarjeta normal, así que no se agregan formas de fondo (manchas, círculos, ondas) solo para lucirlo: las formas decorativas de fondo no van.
+
+## Gráficos y datos
+
+Los gráficos usan su propia paleta, separada de la de marca para que las series se distingan también con daltonismo (validada en claro y en oscuro).
+
+| Serie | Token | Claro | Degradado (claro) | Oscuro | Degradado (oscuro) |
+|---|---|---|---|---|---|
+| 1 | `dato-azul` | `#3366CC` | `#4A80E4 → #2852B0` | `#7BA4F2` | `#7BA4F2 → #4A7BE0` |
+| Foco | `dato-brasa` | `#FF5A1F` | `#FF7A45 → #F04E14` | `#FF5A1F` | `#FF7A45 → #F04E14` |
+| 3 | `dato-turquesa` | `#1D9A8A` | `#1FA38F → #167E70` | `#3CC6B1` | `#3CC6B1 → #21A28F` |
+
+- **Máximo tres series.** Con más, se agrupan en «Otros», se divide en gráficos pequeños o se usa la escala secuencial. Los colores se asignan en orden fijo y siguen a la serie aunque cambie el filtro.
+- **La Brasa marca la serie que importa** (la del mensaje). Cuenta como el foco de la pieza.
+- **Degradados dentro del gráfico:** barras, segmentos, áreas y celdas van del tono alto al bajo de su color. El color plano queda para los detalles que deben romper el patrón: la línea de tendencia, el punto foco o la marca de una meta.
+- **Claro y oscuro:** el mismo gráfico funciona en las dos superficies. En azul, la serie azul y la turquesa suben a sus tonos claros, los textos van en blanco y gris hielo, y la rejilla en blanco al 10 %.
+- **Escala secuencial** (mapas de calor): seis pasos de azul, `dato-escala-0` a `dato-escala-5`. En claro va de claro a oscuro; en oscuro, de oscuro a claro, para que el valor más alto sea siempre el que más resalta. El texto sobre los pasos claros va en tinta y sobre los oscuros en blanco.
+- **Contenedor:** tarjeta blanca sobre fondo claro y vidrio sobre fondo azul.
+- **Lectura:** un solo eje vertical (nunca dos escalas), leyenda o etiquetas directas además del color, etiquetas de 24 px o más en diapositivas y la fuente del dato a la vista. Las marcas cumplen 3:1 contra el fondo.
 
 ## Íconos, ilustración e imágenes
 
@@ -177,6 +199,10 @@ Los radios son de 28 px en tarjetas de diapositiva (el máximo), 20 px en panele
 
 El lienzo es de 1920 × 1080 con margen de 110 px. **La zona de la cámara (x > 1360 px, y < 340 px) queda vacía.** El kit de presentación, el ritual de apertura y cierre y los tipos de diapositiva están en el proyecto de clases.
 
+- **Estilo simple:** fondo nube (claro) o azul, tarjetas blancas tipo Mac, una idea por diapositiva y mucho aire.
+- **Títulos centrados o a la izquierda**, según la diapositiva. El centrado mide 800 px como máximo para no entrar a la zona de la cámara. El de la izquierda puede llegar a 1200 px, y el contenido se apoya en la parte de abajo.
+- **Sin pretítulos** (etiquetas encima del título) ni formas decorativas de fondo.
+
 ## Versiones y contacto
 
 | Versión | Fecha | Cambio |
@@ -184,5 +210,6 @@ El lienzo es de 1920 × 1080 con margen de 110 px. **La zona de la cámara (x > 
 | 1 | 2026-11-02 | Sistema de cristal en tierra y café, con Brasa |
 | 2 | 2026-11-26 | Paleta azul, logo en azul, estilo Mac limpio y aplicaciones |
 | 2.1 | 2026-11-26 | Degradados de una sola familia, roles, colores de estado, CMYK de referencia, voz y tono, alianzas y accesibilidad |
+| 2.2 | 2026-11-26 | Gráficos y datos (tres series con degradado, claro y oscuro, escala secuencial), vidrio y títulos de diapositiva |
 
 Responsable de la marca: Gio (Fredy Giovanny Moreno Torres). Cualquier pieza que no esté cubierta aquí se consulta antes de publicarla.

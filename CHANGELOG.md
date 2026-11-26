@@ -1,5 +1,17 @@
 # Cambios del manual de marca
 
+## 2.2 · 2026-11-26
+
+- **Gráficos y datos:** paleta propia de tres series (`dato-azul`, `dato-brasa` como foco, `dato-turquesa`), cada una
+  con su degradado alto → bajo y sus tonos para fondo oscuro, y una escala secuencial de seis azules
+  (`dato-escala-0` a `-5`) que se invierte en oscuro. Validada para daltonismo y contraste 3:1.
+- **Vidrio:** cuándo se usa (fotos, ilustraciones, contenedores de gráficos sobre azul) y sin formas decorativas de fondo.
+- **Diapositivas:** estilo simple, títulos centrados (máx. 800 px por la cámara) o a la izquierda, sin pretítulos.
+
+Aplicado ese día en:
+- Clases: `motor/simple.css` (estilo simple para las clases nuevas) usa ya estos valores sobre el bloque de marca de
+  `deck.css`. Las 001-006 siguen en la v1.
+
 ## 2.1 · 2026-11-26
 
 Manual importado desde Claude Design y centralizado en este repositorio.

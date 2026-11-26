@@ -1,7 +1,7 @@
 // BeCoach · manual de marca · https://marca.becoach.pro
 // Generado por scripts/construir.py desde tokens/tokens.json. No lo edites a mano.
 export const marca = {
-  "version": "2.1",
+  "version": "2.2",
   "url": "https://marca.becoach.pro",
   "color": {
     "brasa-alta": "#FF7A45",
@@ -37,7 +37,22 @@ export const marca = {
     "texto-sobre-azul": "#FFFFFF",
     "exito": "#1E7A4C",
     "alerta": "#A35F00",
-    "error": "#B3261E"
+    "error": "#B3261E",
+    "dato-azul": "#3366CC",
+    "dato-azul-alto": "#4A80E4",
+    "dato-azul-bajo": "#2852B0",
+    "dato-brasa": "#FF5A1F",
+    "dato-brasa-alto": "#FF7A45",
+    "dato-brasa-bajo": "#F04E14",
+    "dato-turquesa": "#1D9A8A",
+    "dato-turquesa-alto": "#1FA38F",
+    "dato-turquesa-bajo": "#167E70",
+    "dato-escala-0": "#E8EDF4",
+    "dato-escala-1": "#C3D0E6",
+    "dato-escala-2": "#8EA8D6",
+    "dato-escala-3": "#5B82C8",
+    "dato-escala-4": "#3366CC",
+    "dato-escala-5": "#1E2A4E"
   },
   "oscuro": {
     "fondo": "#121A33",
@@ -50,7 +65,19 @@ export const marca = {
     "logo": "#FFFFFF",
     "accion": "#FF5A1F",
     "texto-sobre-accion": "#141B2D",
-    "texto-sobre-azul": "#FFFFFF"
+    "texto-sobre-azul": "#FFFFFF",
+    "dato-azul": "#7BA4F2",
+    "dato-azul-alto": "#7BA4F2",
+    "dato-azul-bajo": "#4A7BE0",
+    "dato-turquesa": "#3CC6B1",
+    "dato-turquesa-alto": "#3CC6B1",
+    "dato-turquesa-bajo": "#21A28F",
+    "dato-escala-0": "#24345E",
+    "dato-escala-1": "#2E4A86",
+    "dato-escala-2": "#3A62B0",
+    "dato-escala-3": "#4A7BE0",
+    "dato-escala-4": "#7BA4F2",
+    "dato-escala-5": "#C2D4F8"
   },
   "spacing": {
     "space-1": "8px",

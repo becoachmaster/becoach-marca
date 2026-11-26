@@ -37,6 +37,21 @@
   --sombra-claro: 0 1px 2px rgba(10,15,31,0.06), 0 12px 32px rgba(30,42,78,0.12); /* Tarjetas sobre fondos claros: suave, al estilo Mac. */
   --sombra-oscuro: inset 0 1px 0 rgba(255,255,255,0.14), 0 28px 70px rgba(5,8,18,0.55); /* Tarjetas de cristal sobre fondos oscuros. */
   --sombra-brasa: 0 0 0 6px rgba(255,90,31,0.14), 0 24px 60px rgba(196,58,8,0.32); /* Halo del foco Brasa. */
+  --dato-azul: #3366cc; /* Serie 1 de los gráficos (azul datos). */
+  --dato-azul-alto: #4a80e4; /* Inicio del degradado de la serie azul (barras, segmentos, áreas, celdas). */
+  --dato-azul-bajo: #2852b0; /* Final del degradado de la serie azul. */
+  --dato-brasa: #ff5a1f; /* La serie que importa en un gráfico (el foco). */
+  --dato-brasa-alto: #ff7a45; /* Inicio del degradado de la serie Brasa. */
+  --dato-brasa-bajo: #f04e14; /* Final del degradado de la serie Brasa. */
+  --dato-turquesa: #1d9a8a; /* Serie 3 de los gráficos. */
+  --dato-turquesa-alto: #1fa38f; /* Inicio del degradado de la serie turquesa. */
+  --dato-turquesa-bajo: #167e70; /* Final del degradado de la serie turquesa. */
+  --dato-escala-0: #e8edf4; /* Escala secuencial (mapa de calor), paso más bajo. */
+  --dato-escala-1: #c3d0e6; /* Escala secuencial, paso 1. */
+  --dato-escala-2: #8ea8d6; /* Escala secuencial, paso 2. */
+  --dato-escala-3: #5b82c8; /* Escala secuencial, paso 3. */
+  --dato-escala-4: #3366cc; /* Escala secuencial, paso 4. */
+  --dato-escala-5: #1e2a4e; /* Escala secuencial, paso más alto. */
 }
 [data-theme="dark"] {
   --fondo: var(--azul-bajo);
@@ -50,6 +65,18 @@
   --accion: var(--brasa);
   --texto-sobre-accion: var(--tinta);
   --texto-sobre-azul: var(--blanco);
+  --dato-azul: #7ba4f2;
+  --dato-azul-alto: #7ba4f2;
+  --dato-azul-bajo: #4a7be0;
+  --dato-turquesa: #3cc6b1;
+  --dato-turquesa-alto: #3cc6b1;
+  --dato-turquesa-bajo: #21a28f;
+  --dato-escala-0: #24345e;
+  --dato-escala-1: #2e4a86;
+  --dato-escala-2: #3a62b0;
+  --dato-escala-3: #4a7be0;
+  --dato-escala-4: #7ba4f2;
+  --dato-escala-5: #c2d4f8;
 }
 :root {
   --space-1: 8px; /* Separación entre un título de tarjeta y su texto. */
