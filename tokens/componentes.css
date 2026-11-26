@@ -1,0 +1,78 @@
+/* BeCoach · sistema de cristal azul (v2.1, 2026-11-26)
+   Reemplaza el bloque "Sistema de cristal" del kit de presentación.
+   Regla de los degradados: dos tonos de la misma familia, del tono a su
+   paso más oscuro (arriba a la izquierda → abajo a la derecha). Nunca se
+   mezclan familias (nada de Brasa dentro de un fondo azul). Nada plano. */
+
+/* ---------- Fondos (clase del <section>) ---------- */
+.fondo { background:
+  radial-gradient(1100px 760px at 8% -6%, rgba(58,90,154,.55), rgba(58,90,154,0) 62%),
+  linear-gradient(160deg, var(--azul) 0%, var(--azul-noche) 100%);
+  color: var(--nube); }
+.fondo-profundo { background:
+  radial-gradient(1300px 900px at 0% 0%, rgba(58,90,154,.40), rgba(58,90,154,0) 65%),
+  linear-gradient(160deg, var(--azul-bajo) 0%, var(--azul-noche) 100%);
+  color: var(--nube); }
+.fondo-claro { background:
+  radial-gradient(1100px 760px at 6% -8%, rgba(255,255,255,.95), rgba(255,255,255,0) 60%),
+  linear-gradient(160deg, var(--nube) 0%, var(--nube-baja) 100%);
+  color: var(--tinta); }
+.fondo-niebla { background:
+  radial-gradient(1100px 760px at 6% -8%, rgba(255,255,255,.95), rgba(255,255,255,0) 60%),
+  linear-gradient(160deg, #EEF3FA 0%, var(--niebla) 100%);
+  color: var(--tinta); }
+/* Compatibilidad: las clases viejas siguen funcionando. */
+.fondo-mineral { background:
+  radial-gradient(1300px 900px at 0% 0%, rgba(58,90,154,.40), rgba(58,90,154,0) 65%),
+  linear-gradient(160deg, var(--azul-bajo) 0%, var(--azul-noche) 100%);
+  color: var(--nube); }
+
+/* ---------- Tarjetas ---------- */
+/* Cristal sobre oscuro: translúcido, borde fino, luz arriba, sombra profunda. */
+.cristal { background: linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,.03));
+  border: 1px solid rgba(255,255,255,.16); box-shadow: var(--sombra-oscuro);
+  border-radius: var(--radius-lg); color: var(--nube); }
+.cristal-opaco { background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.03)), #16203B; }
+/* Claro: blanco Mac sobre fondos claros, del blanco a la nube. */
+.claro { background: linear-gradient(180deg, #FFFFFF 0%, #F7F9FC 100%);
+  border: 1px solid rgba(215,222,232,.9); box-shadow: var(--sombra-claro);
+  border-radius: var(--radius-lg); color: var(--tinta); }
+/* Azul: tarjeta sólida de marca, del azul al azul bajo. */
+.azul { background: linear-gradient(160deg, var(--azul) 0%, var(--azul-bajo) 100%);
+  border: 1px solid rgba(255,255,255,.12); box-shadow: inset 0 1px 0 rgba(255,255,255,.16), 0 24px 60px rgba(10,15,31,.35);
+  border-radius: var(--radius-lg); color: #FFFFFF; }
+/* Brasa: el foco relleno, de la brasa alta a la brasa. Texto en tinta. */
+.brasa { background: linear-gradient(160deg, var(--brasa-alta) 0%, var(--brasa) 100%);
+  border: 1px solid rgba(255,255,255,.35); box-shadow: inset 0 1px 0 rgba(255,255,255,.35), var(--sombra-brasa);
+  border-radius: var(--radius-lg); color: var(--tinta); }
+/* Foco: se suma a cristal o claro. Borde y halo Brasa. */
+.foco { border: 2px solid var(--brasa);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.20), 0 0 0 6px rgba(255,90,31,.14), 0 0 60px rgba(255,90,31,.28), 0 28px 70px rgba(5,8,18,.45); }
+.panel { background: rgba(5,8,18,.40); border: 1px solid rgba(255,255,255,.07); border-radius: var(--radius-md); }
+.vidrio { background: linear-gradient(180deg, rgba(30,42,78,.58), rgba(18,26,51,.42));
+  -webkit-backdrop-filter: blur(22px) saturate(1.3); backdrop-filter: blur(22px) saturate(1.3);
+  border: 1px solid rgba(255,255,255,.18); box-shadow: var(--sombra-oscuro); border-radius: var(--radius-lg); }
+
+/* Baldosa de ícono (88 a 120 px, radio 24 a 28). */
+.baldosa { display: flex; align-items: center; justify-content: center; border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, var(--blanco), var(--azul-bruma)); border: 1px solid rgba(61,90,140,.18); color: var(--azul-acero); }
+.cristal .baldosa, .fondo .baldosa, .fondo-profundo .baldosa { background: linear-gradient(180deg, rgba(255,255,255,.14), rgba(255,255,255,.04)); border-color: rgba(255,255,255,.16); color: var(--azul-hielo); }
+
+/* ---------- Botones (web y redes) ---------- */
+.boton { display: inline-flex; align-items: center; gap: 10px; font: 700 16px/1 var(--font-sans);
+  padding: 14px 24px; min-height: 48px; border-radius: var(--radius-sm); border: 1px solid transparent; cursor: pointer; }
+.boton-brasa { background: linear-gradient(180deg, var(--brasa-alta), var(--brasa)); color: var(--tinta);
+  border-color: rgba(255,255,255,.35); box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 8px 20px rgba(196,58,8,.28); }
+.boton-azul { background: linear-gradient(180deg, var(--azul), var(--azul-bajo)); color: #FFFFFF;
+  border-color: rgba(255,255,255,.10); box-shadow: inset 0 1px 0 rgba(255,255,255,.16), 0 8px 20px rgba(10,15,31,.25); }
+.boton-claro { background: linear-gradient(180deg, #FFFFFF, #F1F4F9); color: var(--tinta); border-color: var(--linea); box-shadow: var(--sombra-claro); }
+.boton-brasa:active { box-shadow: inset 0 2px 8px rgba(196,58,8,.45); }
+.boton-azul:hover { background: linear-gradient(180deg, var(--azul-alto), var(--azul)); }
+.boton:focus-visible { outline: 3px solid var(--azul-hielo); outline-offset: 2px; }
+
+/* ---------- Texto ---------- */
+.brillo { color: var(--brasa); text-shadow: 0 0 40px rgba(255,90,31,.45); }
+.brillo-claro { color: var(--brasa-profunda); }
+.halo { position: absolute; pointer-events: none; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(255,90,31,.28), rgba(255,90,31,0)); }
+.serif { font-family: var(--font-serif); font-style: italic; font-weight: 500; }

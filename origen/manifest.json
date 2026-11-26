@@ -1,0 +1,175 @@
+{
+  "manifestVersion": 3,
+  "name": "BeCoach",
+  "namespace": "BeCoach",
+  "files": [
+    "aplicaciones.md",
+    "assets/Logos/README.md",
+    "components/Botones/README.md",
+    "components/Certificado/README.md",
+    "components/Diapositiva/README.md",
+    "components/Documento/README.md",
+    "components/FirmaCorreo/README.md",
+    "components/FondoZoom/README.md",
+    "components/Fondos/README.md",
+    "components/Logo/README.md",
+    "components/Membrete/README.md",
+    "components/Merch/README.md",
+    "components/Presentacion/README.md",
+    "components/Redes/README.md",
+    "components/TarjetaPresentacion/README.md",
+    "components/Tarjetas/README.md",
+    "components/UsoColor/README.md",
+    "components/bundle.css",
+    "migracion.md",
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [
+    {
+      "name": "Botones",
+      "group": "Acciones",
+      "summary": "Botones para web, landings y posts: 48 px de alto, radio de 12 px, texto en Manrope 700 a 16 px y un degradado vertical de dos tonos de la misma familia (brasa…"
+    },
+    {
+      "name": "Certificado",
+      "group": "Papelería",
+      "summary": "Certificado horizontal tamaño carta (279 × 216 mm) para talleres, bootcamps y programas."
+    },
+    {
+      "name": "Diapositiva",
+      "group": "Diapositivas",
+      "summary": "Así se arma una diapositiva BeCoach en el lienzo de 1920 × 1080: fondo como clase, composición con position:absolute, margen de 110 px y la zona de la cámara v…"
+    },
+    {
+      "name": "Documento",
+      "group": "Papelería",
+      "summary": "Portada e interior de guías prácticas, descargables, informes y propuestas."
+    },
+    {
+      "name": "FirmaCorreo",
+      "group": "Digital",
+      "summary": "Isotipo azul de 56 px a la izquierda; a la derecha, el nombre en azul (Manrope 800, 15 px), el cargo y los datos en tinta suave. - Un filete de 1 px en linea l…"
+    },
+    {
+      "name": "FondoZoom",
+      "group": "Digital",
+      "summary": "Fondo virtual de 1920 × 1080 para Zoom, Meet y Teams."
+    },
+    {
+      "name": "Fondos",
+      "group": "Superficies",
+      "summary": "Los cuatro fondos de diapositiva, que van como clase del ; cada uno es un degradado de dos tonos de la misma familia."
+    },
+    {
+      "name": "Logo",
+      "group": "Marca",
+      "summary": "El logo de BeCoach es la palabra «BeCoach» en Manrope 800, y su color principal es el azul #1E2A4E."
+    },
+    {
+      "name": "Membrete",
+      "group": "Papelería",
+      "summary": "Hoja tamaño carta (216 × 279 mm) para cartas, propuestas, cotizaciones y cuentas de cobro."
+    },
+    {
+      "name": "Merch",
+      "group": "Merch",
+      "summary": "Productos de la marca para eventos, talleres y la comunidad."
+    },
+    {
+      "name": "Presentacion",
+      "group": "Presentaciones",
+      "summary": "Presentaciones de clases, talleres, charlas y propuestas, en el lienzo de 1920 × 1080 del kit de presentación."
+    },
+    {
+      "name": "Redes",
+      "group": "Digital",
+      "summary": "Piezas para Instagram, Facebook, LinkedIn, TikTok y YouTube."
+    },
+    {
+      "name": "TarjetaPresentacion",
+      "group": "Papelería",
+      "summary": "Tarjeta de 90 × 50 mm a dos caras."
+    },
+    {
+      "name": "Tarjetas",
+      "group": "Superficies",
+      "summary": "Las superficies de contenido: tienen radio de 28 px, un borde de 1 px y un degradado de dos tonos de la misma familia."
+    },
+    {
+      "name": "UsoColor",
+      "group": "Color",
+      "summary": "Muestra cómo se reparte el color en una pieza y qué pares de texto y fondo están aprobados, con su contraste medido según WCAG 2.1."
+    }
+  ],
+  "assetGroups": [
+    {
+      "name": "Logos",
+      "tile": "l",
+      "order": [
+        "becoach-azul.svg",
+        "becoach-blanco.svg",
+        "becoach-una-tinta.svg",
+        "isotipo-azul.svg",
+        "isotipo-blanco.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Logos/becoach-azul.svg",
+          "id": "c83a1192d4e0aea31a2000121aabcac2"
+        },
+        {
+          "path": "assets/Logos/becoach-blanco.svg",
+          "id": "0a63788e227d515d7423557d9825765c"
+        },
+        {
+          "path": "assets/Logos/becoach-una-tinta.svg",
+          "id": "d825da735443e82373c89a619e3adb98"
+        },
+        {
+          "path": "assets/Logos/isotipo-azul.svg",
+          "id": "1305d14fb38bb99687e0efb10570b2d2"
+        },
+        {
+          "path": "assets/Logos/isotipo-blanco.svg",
+          "id": "c6b812b9d7c578b53bfa3c343fa24a3c"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/Logos/becoach-azul.svg": {
+        "store": "blob",
+        "id": "c83a1192d4e0aea31a2000121aabcac2",
+        "bytes": 4255,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/becoach-blanco.svg": {
+        "store": "blob",
+        "id": "0a63788e227d515d7423557d9825765c",
+        "bytes": 4255,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/becoach-una-tinta.svg": {
+        "store": "blob",
+        "id": "d825da735443e82373c89a619e3adb98",
+        "bytes": 4255,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/isotipo-azul.svg": {
+        "store": "blob",
+        "id": "1305d14fb38bb99687e0efb10570b2d2",
+        "bytes": 1315,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/isotipo-blanco.svg": {
+        "store": "blob",
+        "id": "c6b812b9d7c578b53bfa3c343fa24a3c",
+        "bytes": 1315,
+        "type": "image/svg+xml"
+      }
+    },
+    "blobBytesUsed": 15395
+  }
+}

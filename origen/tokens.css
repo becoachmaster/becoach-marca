@@ -1,0 +1,156 @@
+/* BeCoach — generated from tokens.json */
+:root, [data-theme="light"] {
+  --brasa-alta: #ff7a45; /* Inicio luminoso del degradado Brasa (brasa-alta → brasa). Nunca sola como color de texto. */
+  --brasa: #ff5a1f; /* El foco y la acción principal. Una sola vez por pieza. Texto Brasa solo sobre azul-bajo o azul-noche (5.5:1 y 6.1:1), o sobre azul a 24 px o más. Nunca como texto sobre claro (2.9:1). */
+  --brasa-baja: #e04a12; /* Sombras y bordes del foco Brasa (halo, presión del botón). No es parte de los degradados y no lleva texto encima (tinta 4.0:1). */
+  --brasa-profunda: #c43a08; /* Brasa para texto e íconos sobre fondos claros (4.95:1 sobre nube, 5.3:1 sobre blanco). Nunca Brasa normal como texto sobre claro. */
+  --azul-alto: #2c3e6e; /* Estado hover de superficies azules y bloques secundarios. No lleva texto Brasa encima (3.3:1). */
+  --azul: #1e2a4e; /* El azul de la marca y del logo. Inicio de los degradados azules (azul → azul-bajo). Bandas, botón secundario, tarjetas sólidas sobre claro y fondos oscuros. */
+  --azul-bajo: #121a33; /* Final de los degradados azules y cuerpo de los fondos oscuros. */
+  --azul-noche: #0a0f1f; /* Final de los fondos oscuros (azul → azul-noche). No usar como relleno de tarjeta. */
+  --azul-luz: #3a5a9a; /* Luz difusa arriba a la izquierda de los fondos oscuros: un brillo de la misma familia, no un segundo color. Solo en degradados radiales. */
+  --azul-acero: #3d5a8c; /* Íconos, números repetidos y etiquetas sobre claro (6.4:1 sobre nube). Nunca sobre azul (2.0:1). */
+  --azul-hielo: #a9bee0; /* Acento secundario sobre oscuro: íconos, números, etiquetas y enlaces (7.4:1 sobre azul). Nunca sobre claro (1.8:1). */
+  --azul-bruma: #dce4f0; /* Tinte de alivio sobre claro: baldosas de íconos, celdas resaltadas, fondos de etiquetas. */
+  --blanco: #ffffff; /* Tarjetas sobre fondos claros y texto sobre azul sólido. */
+  --nube: #f5f7fa; /* Fondo claro principal (estilo Mac limpio) y texto principal sobre oscuro. */
+  --nube-baja: #e8edf4; /* Final del degradado de los fondos claros. */
+  --niebla: #d6dfec; /* Final del degradado del fondo niebla (preguntas de apertura). */
+  --tinta: #141b2d; /* Texto principal sobre claro (16:1 sobre nube) y texto sobre Brasa (5.5:1). */
+  --tinta-suave: #4e5a70; /* Texto secundario sobre claro (6.5:1 sobre nube, 5.5:1 sobre el final del degradado). */
+  --gris-hielo: #a9b4c8; /* Texto secundario sobre oscuro (8.2:1 sobre azul-bajo). */
+  --linea: #d7dee8; /* Línea fina y borde de 1 px sobre claro. */
+  --fondo: var(--nube); /* Fondo de página según el tema. */
+  --superficie: var(--blanco); /* Tarjetas y paneles según el tema. */
+  --texto: var(--tinta); /* Texto principal según el tema. */
+  --texto-suave: var(--tinta-suave); /* Texto secundario según el tema. */
+  --acento: var(--azul-acero); /* Íconos y números repetidos según el tema. */
+  --foco-texto: var(--brasa-profunda); /* La palabra clave en Brasa según el tema. */
+  --borde: var(--linea); /* Borde fino de tarjetas y separadores según el tema. */
+  --logo: var(--azul); /* Color del logotipo BeCoach: azul sobre claro (color principal de la marca), blanco sobre azul u oscuro. Nunca Brasa. */
+  --accion: var(--brasa); /* Rol: botón o enlace de la acción principal. Una por pantalla. */
+  --texto-sobre-accion: var(--tinta); /* Rol: texto sobre Brasa (5.5:1). Nunca blanco (3.1:1). */
+  --texto-sobre-azul: var(--blanco); /* Rol: texto sobre azul y azul bajo (14:1 a 17:1). */
+  --exito: #1e7a4c; /* Solo en la plataforma y formularios: confirmaciones. 5.3:1 sobre blanco. Siempre con ícono o texto, no solo color. */
+  --alerta: #a35f00; /* Solo en la plataforma y formularios: advertencias. 5.0:1 sobre blanco. Siempre con ícono o texto. */
+  --error: #b3261e; /* Solo en la plataforma y formularios: errores. 6.5:1 sobre blanco. Nunca cerca de la Brasa como decoración. */
+  --sombra-claro: 0 1px 2px rgba(10,15,31,0.06), 0 12px 32px rgba(30,42,78,0.12); /* Tarjetas sobre fondos claros: suave, al estilo Mac. */
+  --sombra-oscuro: inset 0 1px 0 rgba(255,255,255,0.14), 0 28px 70px rgba(5,8,18,0.55); /* Tarjetas de cristal sobre fondos oscuros. */
+  --sombra-brasa: 0 0 0 6px rgba(255,90,31,0.14), 0 24px 60px rgba(196,58,8,0.32); /* Halo del foco Brasa. */
+}
+[data-theme="dark"] {
+  --fondo: var(--azul-bajo);
+  --superficie: #1a2442;
+  --texto: var(--nube);
+  --texto-suave: var(--gris-hielo);
+  --acento: var(--azul-hielo);
+  --foco-texto: var(--brasa);
+  --borde: #2a3658;
+  --logo: var(--blanco);
+  --accion: var(--brasa);
+  --texto-sobre-accion: var(--tinta);
+  --texto-sobre-azul: var(--blanco);
+}
+:root {
+  --space-1: 8px; /* Separación entre un título de tarjeta y su texto. */
+  --space-2: 16px; /* Separación mínima entre elementos relacionados. */
+  --space-3: 24px; /* Separación dentro de una tarjeta. */
+  --space-4: 36px; /* Espacio entre tarjetas en diapositivas. */
+  --space-5: 48px; /* Relleno interior de tarjetas en diapositivas. */
+  --space-margen: 110px; /* Margen izquierdo de las diapositivas (contenido entre 110 y 1810 px). */
+  --radius-sm: 12px; /* Campos, etiquetas y botones en web. */
+  --radius-md: 20px; /* Paneles interiores y tarjetas en web. */
+  --radius-lg: 28px; /* Tarjetas y baldosas de íconos en diapositivas. Es el máximo: Gio no quiere bordes más redondeados. */
+  --radius-full: 9999px; /* Solo círculos (nodos, puntos, avatares). */
+  --font-sans: Manrope, -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Arial, sans-serif;
+  --font-serif: Fraunces, Georgia, serif;
+  --text-portada: 800 120px/1.02 var(--font-sans); /* Portada y frase ancla (112 a 136 px). */
+  --text-titulo: 800 88px/1.04 var(--font-sans); /* Título de diapositiva (76 a 100 px), arriba a la izquierda, máximo 1200 px de ancho. */
+  --text-tarjeta-titulo: 800 56px/1.1 var(--font-sans); /* Título dentro de una tarjeta. */
+  --text-apoyo: 600 40px/1.32 var(--font-sans); /* Subtítulos y texto de apoyo (28 a 44 px). */
+  --text-tarjeta-texto: 600 32px/1.35 var(--font-sans); /* Texto dentro de tarjetas (32 a 56 px). */
+  --text-etiqueta: 800 28px/1.2 var(--font-sans); /* Etiquetas, ejes y números. Nunca menos de 24 px en diapositivas. */
+  --text-web-h1: 800 48px/1.06 var(--font-sans); /* Titular de landing o portada de post. */
+  --text-web-h2: 800 32px/1.15 var(--font-sans); /* Títulos de sección. */
+  --text-web-cuerpo: 500 17px/1.55 var(--font-sans); /* Texto corrido, máximo 70 caracteres por línea. */
+  --text-web-pequeno: 600 14px/1.45 var(--font-sans); /* Datos, notas y pies. Nunca menos de 13 px. */
+  --text-cita: italic 500 56px/1.2 var(--font-serif); /* Solo para la voz de otra persona o de una clase anterior. */
+}
+.portada {
+  font-family: var(--font-sans);
+  font-size: 120px;
+  line-height: 1.02;
+  font-weight: 800;
+  letter-spacing: -3.5px;
+}
+.titulo {
+  font-family: var(--font-sans);
+  font-size: 88px;
+  line-height: 1.04;
+  font-weight: 800;
+  letter-spacing: -2.5px;
+}
+.tarjeta-titulo {
+  font-family: var(--font-sans);
+  font-size: 56px;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+.apoyo {
+  font-family: var(--font-sans);
+  font-size: 40px;
+  line-height: 1.32;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.tarjeta-texto {
+  font-family: var(--font-sans);
+  font-size: 32px;
+  line-height: 1.35;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.etiqueta {
+  font-family: var(--font-sans);
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+.web-h1 {
+  font-family: var(--font-sans);
+  font-size: 48px;
+  line-height: 1.06;
+  font-weight: 800;
+  letter-spacing: -1.2px;
+}
+.web-h2 {
+  font-family: var(--font-sans);
+  font-size: 32px;
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -0.6px;
+}
+.web-cuerpo {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.55;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.web-pequeno {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.45;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.cita {
+  font-family: var(--font-serif);
+  font-size: 56px;
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: 0;
+  font-style: italic;
+}

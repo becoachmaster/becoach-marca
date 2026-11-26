@@ -1,0 +1,24 @@
+<!-- @dsCard group="Diapositivas" height=420 subtitle="Una diapositiva modelo, reducida, con la zona de la cámara marcada" -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@1,500&family=Manrope:wght@400..800&display=swap">
+<div class="marco"><div class="lienzo fondo-claro">
+  <h2>El ciclo de la promesa</h2>
+  <p class="sub">Quien persigue intenta arreglar en la fase 3 lo que no se hizo en la fase 2.</p>
+  <div class="c claro" style="left:110px;top:360px"><div class="baldosa bl">1</div><div><h3>Pedido</h3><p>Qué necesito, de quién y para cuándo.</p></div></div>
+  <div class="c brasa" style="left:970px;top:360px"><div class="baldosa bl" style="background:rgba(255,255,255,.28);border-color:rgba(255,255,255,.4);color:var(--tinta)">2</div><div><h3>Acuerdo</h3><p style="color:var(--tinta)">Cómo se ve terminado y cuándo nos revisamos.</p></div></div>
+  <div class="c claro" style="left:110px;top:680px"><div class="baldosa bl">4</div><div><h3>Cierre</h3><p>Declaro que quedé satisfecho, o reclamo.</p></div></div>
+  <div class="c azul" style="left:970px;top:680px"><div class="baldosa bl" style="background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.18);color:var(--azul-hielo)">3</div><div><h3 style="color:#fff">Ejecución</h3><p style="color:var(--gris-hielo)">El otro cumple, y avisa si algo cambia.</p></div></div>
+  <div class="zona">zona de la cámara</div>
+</div></div>
+<style>
+body{margin:0;font-family:var(--font-sans);background:var(--fondo)}
+.marco{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden}
+.lienzo{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+h2{position:absolute;left:110px;top:96px;margin:0;font-size:84px;font-weight:800;letter-spacing:-2.5px;color:var(--tinta)}
+.sub{position:absolute;left:110px;top:210px;width:1200px;margin:0;font-size:36px;font-weight:600;color:var(--tinta-suave)}
+.c{position:absolute;width:840px;height:300px;padding:0 48px;display:flex;align-items:center;gap:40px}
+.c h3{margin:0;font-size:56px;font-weight:800;letter-spacing:-1.5px;color:var(--tinta)}
+.c p{margin:8px 0 0;font-size:32px;font-weight:600;color:var(--tinta-suave)}
+.bl{width:120px;height:120px;flex:none;font-size:48px;font-weight:800}
+.zona{position:absolute;left:1360px;top:0;width:560px;height:340px;border:3px dashed rgba(255,90,31,.8);background:rgba(255,90,31,.08);color:var(--brasa-profunda);font-size:28px;font-weight:800;display:flex;align-items:center;justify-content:center}
+</style>
+<script>{const m=document.querySelector('.marco'),l=document.querySelector('.lienzo');const f=()=>{l.style.transform='scale('+(m.clientWidth/1920)+')'};new ResizeObserver(f).observe(m);f();}</script>

@@ -1,0 +1,12 @@
+<!-- @dsCard group="Acciones" height=180 subtitle="Brasa para la acción principal, azul y claro para las demás" -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@1,500&family=Manrope:wght@400..800&display=swap">
+<div class="escala"><div class="etapa" style="width:960px"><div class="w">
+  <div class="b fondo-claro"><button class="boton boton-brasa">Regístrate gratis</button><button class="boton boton-azul">Ver clases</button><button class="boton boton-claro">Agendar llamada</button></div>
+  <div class="b fondo"><button class="boton boton-brasa">Entrar a la plataforma</button><button class="boton boton-claro">Más tarde</button></div>
+</div></div></div>
+<style>.escala{position:relative;width:100%;overflow:hidden}.etapa{display:flow-root;transform-origin:0 0;margin:0 auto}
+body{margin:0;font-family:var(--font-sans)}
+.w{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.b{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:28px;min-height:180px}
+</style>
+<script>{const e=document.querySelector(".escala"),l=e.firstElementChild,W=parseFloat(l.style.width);const f=()=>{const s=Math.min(1,e.clientWidth/W);l.style.transform=s<1?"scale("+s+")":"";l.style.marginLeft=s<1?"0":"";e.style.height=(l.offsetHeight*s)+"px"};const ro=new ResizeObserver(f);ro.observe(e);ro.observe(l);if(document.fonts)document.fonts.ready.then(f);f();}</script>

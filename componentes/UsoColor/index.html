@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UsoColor · Marca BeCoach</title>
+<link rel="icon" href="../../assets/logos/isotipo-azul.svg">
+<link rel="stylesheet" href="../../tokens/becoach.css">
+<style>
+ body{margin:0;background:var(--nube);color:var(--tinta);font-family:var(--font-sans)}
+ header{display:flex;align-items:center;gap:16px;padding:20px 24px;border-bottom:1px solid var(--linea);background:#fff}
+ header img{height:26px} header a{color:var(--azul-acero);font-weight:700;text-decoration:none}
+ main{max-width:1180px;margin:0 auto;padding:32px 16px}
+ h1{font:var(--text-web-h2);color:var(--azul);margin:0 0 8px} .nota{color:var(--tinta-suave);margin:0 0 24px;max-width:70ch;line-height:1.55}
+ .lienzo{background:#fff;border:1px solid var(--linea);border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--sombra-claro)}
+ .doc{margin-top:28px;line-height:1.6;max-width:75ch}
+</style></head>
+<body><header><a href="../../"><img src="../../assets/logos/becoach-azul.svg" alt="BeCoach"></a><a href="../../">← Manual</a></header>
+<main><h1>UsoColor</h1><p class="nota">Muestra cómo se reparte el color en una pieza y qué pares de texto y fondo están aprobados, con su contraste medido según WCAG 2.1.</p><div class="lienzo">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@1,500&family=Manrope:wght@400..800&display=swap">
+<div class="escala"><div class="etapa" style="width:960px"><div class="w">
+ <p class="h">Proporción en una pieza</p>
+ <div class="bar"><div style="flex:60;background:linear-gradient(160deg,#1E2A4E,#0A0F1F)"><span>60 % azul o nube · el fondo</span></div><div style="flex:30;background:linear-gradient(180deg,#fff,#F5F7FA);color:#141B2D"><span>30 % blancos y cristal · las tarjetas</span></div><div style="flex:10;background:linear-gradient(160deg,#FF7A45,#FF5A1F);color:#141B2D"><span>10 % Brasa</span></div></div>
+ <p class="h">Combinaciones aprobadas para texto</p>
+ <div class="gr"><div class="ch" style="background:#F5F7FA;color:#141B2D"><b>Aa</b><span>Tinta sobre Nube</span><em>16.0 : 1</em></div><div class="ch" style="background:#FFFFFF;color:#1E2A4E"><b>Aa</b><span>Azul sobre Blanco</span><em>14.0 : 1</em></div><div class="ch" style="background:#1E2A4E;color:#FFFFFF"><b>Aa</b><span>Blanco sobre Azul</span><em>14.0 : 1</em></div><div class="ch" style="background:#1E2A4E;color:#A9BEE0"><b>Aa</b><span>Azul hielo sobre Azul</span><em>7.4 : 1</em></div><div class="ch" style="background:#F5F7FA;color:#3D5A8C"><b>Aa</b><span>Azul acero sobre Nube</span><em>6.4 : 1</em></div><div class="ch" style="background:#FF5A1F;color:#141B2D"><b>Aa</b><span>Tinta sobre Brasa</span><em>5.5 : 1</em></div><div class="ch" style="background:#121A33;color:#FF5A1F"><b>Aa</b><span>Brasa sobre Azul bajo</span><em>5.5 : 1</em></div><div class="ch" style="background:#F5F7FA;color:#C43A08"><b>Aa</b><span>Brasa prof. sobre Nube</span><em>4.95 : 1</em></div></div>
+ <p class="h">Combinaciones prohibidas</p>
+ <div class="gr"><div class="ch" style="background:#FF5A1F;color:#FFFFFF"><b>Aa</b><span>Blanco sobre Brasa</span><em>3.1 : 1</em><i>✕</i></div><div class="ch" style="background:#F5F7FA;color:#FF5A1F"><b>Aa</b><span>Brasa sobre Nube</span><em>2.9 : 1</em><i>✕</i></div><div class="ch" style="background:#1E2A4E;color:#3D5A8C"><b>Aa</b><span>Azul acero sobre Azul</span><em>2.0 : 1</em><i>✕</i></div><div class="ch" style="background:#F5F7FA;color:#A9BEE0"><b>Aa</b><span>Azul hielo sobre Nube</span><em>1.8 : 1</em><i>✕</i></div></div>
+</div></div></div>
+<style>body{margin:0;font-family:var(--font-sans);background:var(--fondo);color:var(--texto)}*{box-sizing:border-box}p,h1,h2,h3{margin:0}.escala{position:relative;width:100%;overflow:hidden}.etapa{display:flow-root;transform-origin:0 0;margin:0 auto}.w{padding:22px 24px;background:var(--nube)}.h{font-size:13px;font-weight:800;color:var(--tinta);margin:4px 0 10px}
+.bar{display:flex;height:64px;border-radius:12px;overflow:hidden;margin-bottom:22px;border:1px solid var(--linea)}.bar>div{display:flex;align-items:flex-end;padding:10px 12px;color:#fff;min-width:0}.bar span{font-size:12px;font-weight:700;white-space:nowrap}
+.gr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:20px}
+.ch{position:relative;height:96px;border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid rgba(20,27,45,.08)}
+.ch b{font-size:26px;font-weight:800;line-height:1}.ch span{font-size:12px;font-weight:700}.ch em{position:absolute;right:12px;top:12px;font-style:normal;font-size:12px;font-weight:800}
+.ch i{position:absolute;right:12px;bottom:10px;font-style:normal;font-size:18px;font-weight:800}</style>
+<script>{const e=document.querySelector(".escala"),l=e.firstElementChild,W=parseFloat(l.style.width);const f=()=>{const s=Math.min(1,e.clientWidth/W);l.style.transform=s<1?"scale("+s+")":"";l.style.marginLeft=s<1?"0":"";e.style.height=(l.offsetHeight*s)+"px"};const ro=new ResizeObserver(f);ro.observe(e);ro.observe(l);if(document.fonts)document.fonts.ready.then(f);f();}</script>
+
+</div><div class="doc" id="doc"></div></main>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script>fetch("../../manual/componentes/UsoColor.md").then(r=>r.ok?r.text():"").then(t=>{if(t&&window.marked)document.getElementById("doc").innerHTML=marked.parse(t)}).catch(()=>{})</script>
+</body></html>

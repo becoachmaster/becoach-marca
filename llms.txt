@@ -1,0 +1,41 @@
+# BeCoach · manual de marca y diseño
+
+> Fuente única de la marca BeCoach (Arquitectura del Ser): logo, color, tipografía, superficies, voz y aplicaciones. Versión 2.1 (2026-11-26): azul de marca #1E2A4E y Brasa #FF5A1F solo como foco. Antes de diseñar, escribir o animar cualquier pieza con la marca, lee lo que corresponda aquí. Si algo choca con una copia en otro proyecto, manda este manual.
+
+Reglas que no se rompen:
+- Logo azul #1E2A4E sobre claro y blanco sobre azul u oscuro. Nunca en Brasa. Usa los archivos, no lo reconstruyas.
+- Brasa (#FF5A1F) aparece una sola vez por pieza: el foco o la acción principal. Sobre Brasa el texto va en tinta #141B2D, nunca en blanco.
+- Degradados de dos tonos de la misma familia (azul con azul, Brasa con Brasa). Nada plano en fondos oscuros.
+- Contraste 4.5:1 mínimo (3:1 desde 24 px). Manrope en todo; Fraunces itálica solo en citas.
+- Radio máximo 28 px. Sin etiquetas pequeñas en mayúsculas antes del título. En diapositivas, la zona de la cámara (x > 1360, y < 340) queda vacía.
+- Voz: tuteo neutro colombiano (nunca voseo), directa, confrontativa con respeto, rigurosa y concreta. Se escribe «BeCoach».
+
+## Manual
+
+- [Manual completo en un solo archivo](https://marca.becoach.pro/manual-completo.md): todo junto; léelo si la tarea toca varias áreas.
+- [Manual (esencia, voz, logo, color, tipografía, superficies)](https://marca.becoach.pro/manual/manual.md)
+- [Aplicaciones (papelería, presentaciones, digital, merch, impresión)](https://marca.becoach.pro/manual/aplicaciones.md)
+- [Migración desde la versión 1 (tierra y café → azul)](https://marca.becoach.pro/manual/migracion.md)
+
+## Tokens
+
+- [tokens.json (fuente)](https://marca.becoach.pro/tokens/tokens.json): colores con uso, roles claro/oscuro, tipografía, espaciado, radios y sombras.
+- [Paleta en tabla](https://marca.becoach.pro/tokens/paleta.md)
+- [becoach.css](https://marca.becoach.pro/tokens/becoach.css): tokens + fuentes + clases (fondo, cristal, claro, azul, brasa, foco, boton…) para enlazar desde una página.
+- [tokens.scss](https://marca.becoach.pro/tokens/tokens.scss) · [tokens.js](https://marca.becoach.pro/tokens/tokens.js) · [componentes.css](https://marca.becoach.pro/tokens/componentes.css)
+
+## Componentes (reglas + ejemplo en vivo)
+
+- [Logo](https://marca.becoach.pro/manual/componentes/Logo.md) · [ejemplo](https://marca.becoach.pro/componentes/Logo/)
+- [Uso del color y contrastes](https://marca.becoach.pro/manual/componentes/UsoColor.md)
+- [Fondos](https://marca.becoach.pro/manual/componentes/Fondos.md) · [Tarjetas](https://marca.becoach.pro/manual/componentes/Tarjetas.md) · [Botones](https://marca.becoach.pro/manual/componentes/Botones.md)
+- [Diapositiva](https://marca.becoach.pro/manual/componentes/Diapositiva.md) · [Presentación](https://marca.becoach.pro/manual/componentes/Presentacion.md)
+- [Redes (post, carrusel, historia, reel, miniatura)](https://marca.becoach.pro/manual/componentes/Redes.md)
+- [Fondo de Zoom](https://marca.becoach.pro/manual/componentes/FondoZoom.md) · [Firma de correo](https://marca.becoach.pro/manual/componentes/FirmaCorreo.md)
+- [Documento](https://marca.becoach.pro/manual/componentes/Documento.md) · [Membrete](https://marca.becoach.pro/manual/componentes/Membrete.md) · [Certificado](https://marca.becoach.pro/manual/componentes/Certificado.md) · [Tarjeta de presentación](https://marca.becoach.pro/manual/componentes/TarjetaPresentacion.md) · [Merch](https://marca.becoach.pro/manual/componentes/Merch.md)
+
+## Archivos
+
+- Logos SVG: [azul](https://marca.becoach.pro/assets/logos/becoach-azul.svg), [blanco](https://marca.becoach.pro/assets/logos/becoach-blanco.svg), [una tinta](https://marca.becoach.pro/assets/logos/becoach-una-tinta.svg), [isotipo azul](https://marca.becoach.pro/assets/logos/isotipo-azul.svg), [isotipo blanco](https://marca.becoach.pro/assets/logos/isotipo-blanco.svg)
+- Logos PNG y favicon: https://marca.becoach.pro/assets/logos/png/ (becoach-azul-1600.png, isotipo-azul-512.png, favicon.ico…)
+- Fuentes: https://marca.becoach.pro/assets/fuentes/ (Manrope.ttf variable, Manrope-Medium/Bold/ExtraBold.ttf, fraunces-latin.woff2)

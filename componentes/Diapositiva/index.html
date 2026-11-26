@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diapositiva · Marca BeCoach</title>
+<link rel="icon" href="../../assets/logos/isotipo-azul.svg">
+<link rel="stylesheet" href="../../tokens/becoach.css">
+<style>
+ body{margin:0;background:var(--nube);color:var(--tinta);font-family:var(--font-sans)}
+ header{display:flex;align-items:center;gap:16px;padding:20px 24px;border-bottom:1px solid var(--linea);background:#fff}
+ header img{height:26px} header a{color:var(--azul-acero);font-weight:700;text-decoration:none}
+ main{max-width:1180px;margin:0 auto;padding:32px 16px}
+ h1{font:var(--text-web-h2);color:var(--azul);margin:0 0 8px} .nota{color:var(--tinta-suave);margin:0 0 24px;max-width:70ch;line-height:1.55}
+ .lienzo{background:#fff;border:1px solid var(--linea);border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--sombra-claro)}
+ .doc{margin-top:28px;line-height:1.6;max-width:75ch}
+</style></head>
+<body><header><a href="../../"><img src="../../assets/logos/becoach-azul.svg" alt="BeCoach"></a><a href="../../">← Manual</a></header>
+<main><h1>Diapositiva</h1><p class="nota">Así se arma una diapositiva BeCoach en el lienzo de 1920 × 1080: fondo como clase, composición con position:absolute, margen de 110 px y la zona de la cámara v…</p><div class="lienzo">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@1,500&family=Manrope:wght@400..800&display=swap">
+<div class="marco"><div class="lienzo fondo-claro">
+  <h2>El ciclo de la promesa</h2>
+  <p class="sub">Quien persigue intenta arreglar en la fase 3 lo que no se hizo en la fase 2.</p>
+  <div class="c claro" style="left:110px;top:360px"><div class="baldosa bl">1</div><div><h3>Pedido</h3><p>Qué necesito, de quién y para cuándo.</p></div></div>
+  <div class="c brasa" style="left:970px;top:360px"><div class="baldosa bl" style="background:rgba(255,255,255,.28);border-color:rgba(255,255,255,.4);color:var(--tinta)">2</div><div><h3>Acuerdo</h3><p style="color:var(--tinta)">Cómo se ve terminado y cuándo nos revisamos.</p></div></div>
+  <div class="c claro" style="left:110px;top:680px"><div class="baldosa bl">4</div><div><h3>Cierre</h3><p>Declaro que quedé satisfecho, o reclamo.</p></div></div>
+  <div class="c azul" style="left:970px;top:680px"><div class="baldosa bl" style="background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.18);color:var(--azul-hielo)">3</div><div><h3 style="color:#fff">Ejecución</h3><p style="color:var(--gris-hielo)">El otro cumple, y avisa si algo cambia.</p></div></div>
+  <div class="zona">zona de la cámara</div>
+</div></div>
+<style>
+body{margin:0;font-family:var(--font-sans);background:var(--fondo)}
+.marco{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden}
+.lienzo{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+h2{position:absolute;left:110px;top:96px;margin:0;font-size:84px;font-weight:800;letter-spacing:-2.5px;color:var(--tinta)}
+.sub{position:absolute;left:110px;top:210px;width:1200px;margin:0;font-size:36px;font-weight:600;color:var(--tinta-suave)}
+.c{position:absolute;width:840px;height:300px;padding:0 48px;display:flex;align-items:center;gap:40px}
+.c h3{margin:0;font-size:56px;font-weight:800;letter-spacing:-1.5px;color:var(--tinta)}
+.c p{margin:8px 0 0;font-size:32px;font-weight:600;color:var(--tinta-suave)}
+.bl{width:120px;height:120px;flex:none;font-size:48px;font-weight:800}
+.zona{position:absolute;left:1360px;top:0;width:560px;height:340px;border:3px dashed rgba(255,90,31,.8);background:rgba(255,90,31,.08);color:var(--brasa-profunda);font-size:28px;font-weight:800;display:flex;align-items:center;justify-content:center}
+</style>
+<script>{const m=document.querySelector('.marco'),l=document.querySelector('.lienzo');const f=()=>{l.style.transform='scale('+(m.clientWidth/1920)+')'};new ResizeObserver(f).observe(m);f();}</script>
+
+</div><div class="doc" id="doc"></div></main>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script>fetch("../../manual/componentes/Diapositiva.md").then(r=>r.ok?r.text():"").then(t=>{if(t&&window.marked)document.getElementById("doc").innerHTML=marked.parse(t)}).catch(()=>{})</script>
+</body></html>

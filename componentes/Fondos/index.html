@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fondos · Marca BeCoach</title>
+<link rel="icon" href="../../assets/logos/isotipo-azul.svg">
+<link rel="stylesheet" href="../../tokens/becoach.css">
+<style>
+ body{margin:0;background:var(--nube);color:var(--tinta);font-family:var(--font-sans)}
+ header{display:flex;align-items:center;gap:16px;padding:20px 24px;border-bottom:1px solid var(--linea);background:#fff}
+ header img{height:26px} header a{color:var(--azul-acero);font-weight:700;text-decoration:none}
+ main{max-width:1180px;margin:0 auto;padding:32px 16px}
+ h1{font:var(--text-web-h2);color:var(--azul);margin:0 0 8px} .nota{color:var(--tinta-suave);margin:0 0 24px;max-width:70ch;line-height:1.55}
+ .lienzo{background:#fff;border:1px solid var(--linea);border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--sombra-claro)}
+ .doc{margin-top:28px;line-height:1.6;max-width:75ch}
+</style></head>
+<body><header><a href="../../"><img src="../../assets/logos/becoach-azul.svg" alt="BeCoach"></a><a href="../../">← Manual</a></header>
+<main><h1>Fondos</h1><p class="nota">Los cuatro fondos de diapositiva, que van como clase del ; cada uno es un degradado de dos tonos de la misma familia.</p><div class="lienzo">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@1,500&family=Manrope:wght@400..800&display=swap">
+<div class="escala"><div class="etapa" style="width:960px"><div class="g">
+  <div class="m fondo"><b>fondo</b><span>Oscuro principal</span></div>
+  <div class="m fondo-profundo"><b>fondo-profundo</b><span>Divisores, repaso, cierre</span></div>
+  <div class="m fondo-claro"><b>fondo-claro</b><span>Modelo, comparación, ancla</span></div>
+  <div class="m fondo-niebla"><b>fondo-niebla</b><span>Preguntas de apertura</span></div>
+</div></div></div>
+<style>.escala{position:relative;width:100%;overflow:hidden}.etapa{display:flow-root;transform-origin:0 0;margin:0 auto}
+body{margin:0;font-family:var(--font-sans);background:var(--fondo)}
+.g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding:20px}
+.m{aspect-ratio:16/9;border-radius:var(--radius-md);padding:16px;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;border:1px solid var(--borde)}
+.m b{font-size:16px;font-weight:800}.m span{font-size:13px;font-weight:600;opacity:.75}
+</style>
+<script>{const e=document.querySelector(".escala"),l=e.firstElementChild,W=parseFloat(l.style.width);const f=()=>{const s=Math.min(1,e.clientWidth/W);l.style.transform=s<1?"scale("+s+")":"";l.style.marginLeft=s<1?"0":"";e.style.height=(l.offsetHeight*s)+"px"};const ro=new ResizeObserver(f);ro.observe(e);ro.observe(l);if(document.fonts)document.fonts.ready.then(f);f();}</script>
+
+</div><div class="doc" id="doc"></div></main>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script>fetch("../../manual/componentes/Fondos.md").then(r=>r.ok?r.text():"").then(t=>{if(t&&window.marked)document.getElementById("doc").innerHTML=marked.parse(t)}).catch(()=>{})</script>
+</body></html>

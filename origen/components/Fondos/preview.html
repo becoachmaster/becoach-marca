@@ -1,0 +1,15 @@
+<!-- @dsCard group="Superficies" height=300 subtitle="Los cuatro fondos de diapositiva" -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@1,500&family=Manrope:wght@400..800&display=swap">
+<div class="escala"><div class="etapa" style="width:960px"><div class="g">
+  <div class="m fondo"><b>fondo</b><span>Oscuro principal</span></div>
+  <div class="m fondo-profundo"><b>fondo-profundo</b><span>Divisores, repaso, cierre</span></div>
+  <div class="m fondo-claro"><b>fondo-claro</b><span>Modelo, comparación, ancla</span></div>
+  <div class="m fondo-niebla"><b>fondo-niebla</b><span>Preguntas de apertura</span></div>
+</div></div></div>
+<style>.escala{position:relative;width:100%;overflow:hidden}.etapa{display:flow-root;transform-origin:0 0;margin:0 auto}
+body{margin:0;font-family:var(--font-sans);background:var(--fondo)}
+.g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding:20px}
+.m{aspect-ratio:16/9;border-radius:var(--radius-md);padding:16px;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;border:1px solid var(--borde)}
+.m b{font-size:16px;font-weight:800}.m span{font-size:13px;font-weight:600;opacity:.75}
+</style>
+<script>{const e=document.querySelector(".escala"),l=e.firstElementChild,W=parseFloat(l.style.width);const f=()=>{const s=Math.min(1,e.clientWidth/W);l.style.transform=s<1?"scale("+s+")":"";l.style.marginLeft=s<1?"0":"";e.style.height=(l.offsetHeight*s)+"px"};const ro=new ResizeObserver(f);ro.observe(e);ro.observe(l);if(document.fonts)document.fonts.ready.then(f);f();}</script>

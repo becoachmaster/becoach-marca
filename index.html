@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual de marca BeCoach</title>
+<meta name="description" content="Manual de marca y diseño de BeCoach: logo, color, tipografía, superficies y aplicaciones. Fuente única para todos los activos digitales.">
+<link rel="icon" href="assets/logos/isotipo-azul.svg">
+<link rel="stylesheet" href="tokens/becoach.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--nube); color: var(--tinta); font: var(--text-web-cuerpo); }
+  a { color: var(--azul-acero); }
+  .barra { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 20px; padding: 14px 24px;
+    background: rgba(255,255,255,.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--linea); }
+  .barra img { height: 24px; display: block; }
+  .barra nav { display: flex; gap: 18px; flex-wrap: wrap; font: var(--text-web-pequeno); }
+  .barra nav a { text-decoration: none; color: var(--tinta-suave); }
+  .barra nav a:hover { color: var(--azul); }
+  .portada { padding: 72px 16px 56px; }
+  .portada .in, main { max-width: 1120px; margin: 0 auto; }
+  .portada h1 { font: var(--text-web-h1); letter-spacing: -1.2px; margin: 0 0 14px; color: #fff; max-width: 18ch; }
+  .portada h1 em { font-style: normal; color: var(--brasa); }
+  .portada p { color: var(--gris-hielo); max-width: 60ch; margin: 0 0 28px; }
+  .portada .acciones { display: flex; gap: 12px; flex-wrap: wrap; }
+  .portada .acciones a { text-decoration: none; }
+  main { padding: 48px 16px 80px; }
+  h2.sec { font: var(--text-web-h2); color: var(--azul); margin: 56px 0 18px; }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+  .ficha { display: block; padding: 20px; background: #fff; border: 1px solid var(--linea); border-radius: var(--radius-md);
+    box-shadow: var(--sombra-claro); text-decoration: none; color: var(--tinta); }
+  .ficha:hover { border-color: var(--azul-acero); }
+  .ficha b { display: block; color: var(--azul); margin-bottom: 4px; }
+  .ficha span { font: var(--text-web-pequeno); color: var(--tinta-suave); }
+  .muestras { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+  .muestra { border-radius: var(--radius-sm); overflow: hidden; border: 1px solid var(--linea); background: #fff; }
+  .muestra i { display: block; height: 72px; }
+  .muestra div { padding: 10px 12px; font: var(--text-web-pequeno); }
+  .muestra code { color: var(--tinta-suave); }
+  .doc { background: #fff; border: 1px solid var(--linea); border-radius: var(--radius-md); padding: 8px 32px 32px; box-shadow: var(--sombra-claro); }
+  .doc h1 { font: var(--text-web-h2); color: var(--azul); }
+  .doc h2 { color: var(--azul); margin-top: 40px; }
+  .doc table { border-collapse: collapse; width: 100%; font-size: 15px; display: block; overflow-x: auto; }
+  .doc th, .doc td { border-bottom: 1px solid var(--linea); padding: 8px 10px; text-align: left; vertical-align: top; }
+  .doc code { background: var(--nube); padding: 1px 5px; border-radius: 6px; font-size: .92em; }
+  .logos { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+  .logos a { display: flex; align-items: center; justify-content: center; height: 120px; border-radius: var(--radius-md);
+    border: 1px solid var(--linea); padding: 24px; background: #fff; }
+  .logos a.oscuro { background: linear-gradient(160deg, var(--azul), var(--azul-bajo)); border-color: transparent; }
+  .logos img { max-width: 100%; max-height: 64px; }
+  pre { background: var(--azul-bajo); color: var(--nube); padding: 16px; border-radius: var(--radius-sm); overflow-x: auto; font-size: 14px; }
+  @media (max-width: 640px) { .barra nav { display: none; } .doc { padding: 4px 16px 20px; } }
+</style>
+</head>
+<body>
+<header class="barra">
+  <a href="./"><img src="assets/logos/becoach-azul.svg" alt="BeCoach"></a>
+  <nav>
+    <a href="#manual">Manual</a><a href="#color">Color</a><a href="#logos">Logos</a>
+    <a href="#componentes">Componentes</a><a href="#usar">Cómo usarlo</a>
+  </nav>
+</header>
+
+<section class="portada fondo">
+  <div class="in">
+    <h1>Manual de marca y diseño de <em>BeCoach</em></h1>
+    <p>La fuente única de la marca: logo, color, tipografía, superficies y aplicaciones. Todo lo que sale con la marca —clases, videos, reels, landings, la plataforma, papelería y merch— se hace desde aquí.</p>
+    <div class="acciones">
+      <a class="boton boton-brasa" href="manual-completo.md">Manual completo (texto)</a>
+      <a class="boton boton-claro" href="tokens/tokens.json">tokens.json</a>
+    </div>
+  </div>
+</section>
+
+<main>
+  <h2 class="sec" id="color">Color</h2>
+  <div class="muestras" id="muestras"></div>
+
+  <h2 class="sec" id="logos">Logos</h2>
+  <div class="logos">
+    <a href="assets/logos/becoach-azul.svg" download><img src="assets/logos/becoach-azul.svg" alt="Logotipo azul"></a>
+    <a class="oscuro" href="assets/logos/becoach-blanco.svg" download><img src="assets/logos/becoach-blanco.svg" alt="Logotipo blanco"></a>
+    <a href="assets/logos/becoach-una-tinta.svg" download><img src="assets/logos/becoach-una-tinta.svg" alt="Logotipo a una tinta"></a>
+    <a href="assets/logos/isotipo-azul.svg" download><img src="assets/logos/isotipo-azul.svg" alt="Isotipo azul"></a>
+    <a class="oscuro" href="assets/logos/isotipo-blanco.svg" download><img src="assets/logos/isotipo-blanco.svg" alt="Isotipo blanco"></a>
+  </div>
+  <p>PNG: <a href="assets/logos/png/becoach-azul-1600.png">logotipo azul</a> ·
+    <a href="assets/logos/png/becoach-blanco-1600.png">logotipo blanco</a> ·
+    <a href="assets/logos/png/becoach-una-tinta-1600.png">una tinta</a> ·
+    <a href="assets/logos/png/isotipo-azul-1024.png">isotipo azul</a> ·
+    <a href="assets/logos/png/isotipo-blanco-512.png">isotipo blanco</a> ·
+    <a href="assets/logos/png/favicon.ico">favicon</a></p>
+
+  <h2 class="sec" id="componentes">Componentes</h2>
+  <div class="rejilla" id="componentes-lista"></div>
+
+  <h2 class="sec" id="usar">Cómo usarlo</h2>
+  <div class="doc">
+    <h3>En una página web</h3>
+    <pre>&lt;link rel="stylesheet" href="https://marca.becoach.pro/tokens/becoach.css"&gt;</pre>
+    <p>Trae los tokens (<code>var(--azul)</code>, <code>var(--accion)</code>…), las fuentes y las clases del sistema (<code>fondo</code>, <code>cristal</code>, <code>claro</code>, <code>boton boton-brasa</code>…).</p>
+    <h3>En una conversación o tarea con IA</h3>
+    <p>Pasa el enlace <code>https://marca.becoach.pro/llms.txt</code>. Indica qué leer según la tarea; el manual entero en un archivo está en <code>manual-completo.md</code>.</p>
+    <h3>En código</h3>
+    <p><code>tokens/tokens.json</code> (fuente), <code>tokens.css</code>, <code>tokens.scss</code>, <code>tokens.js</code>. Nunca copies un hex a mano: usa el nombre del token.</p>
+  </div>
+
+  <h2 class="sec" id="manual">Manual</h2>
+  <div class="doc" id="manual-doc"><p>Cargando…</p></div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script>
+  const COMP = ["Logo","UsoColor","Fondos","Tarjetas","Botones","Diapositiva","Presentacion","Redes","FondoZoom","FirmaCorreo","Documento","Membrete","Certificado","TarjetaPresentacion","Merch","Cover"];
+  document.getElementById("componentes-lista").innerHTML = COMP.map(n =>
+    `<a class="ficha" href="componentes/${n}/"><b>${n.replace(/([a-z])([A-Z])/g, "$1 $2")}</b><span>Ejemplo en vivo y reglas</span></a>`).join("");
+
+  fetch("tokens/tokens.json").then(r => r.json()).then(d => {
+    const base = Object.fromEntries(d.color.tokens.map(t => [t.name, t.value]));
+    const res = v => { if (typeof v === "object") v = v.light; const m = /^\{(.+)\}$/.exec(v); return m ? res(base[m[1]]) : v; };
+    document.getElementById("muestras").innerHTML = d.color.tokens
+      .filter(t => typeof t.value === "string" && t.value.startsWith("#"))
+      .map(t => `<div class="muestra" title="${t.usage.replace(/"/g, "&quot;")}"><i style="background:${res(t.value)}"></i><div><b>${t.name}</b><br><code>${res(t.value).toUpperCase()}</code></div></div>`).join("");
+  }).catch(() => {});
+
+  fetch("manual/manual.md").then(r => r.text()).then(t => {
+    document.getElementById("manual-doc").innerHTML = window.marked ? marked.parse(t) : "<pre>" + t + "</pre>";
+  }).catch(() => { document.getElementById("manual-doc").innerHTML = '<p><a href="manual/manual.md">Abrir el manual</a></p>'; });
+</script>
+</body>
+</html>

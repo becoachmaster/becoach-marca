@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cover · Marca BeCoach</title>
+<link rel="icon" href="../../assets/logos/isotipo-azul.svg">
+<link rel="stylesheet" href="../../tokens/becoach.css">
+<style>
+ body{margin:0;background:var(--nube);color:var(--tinta);font-family:var(--font-sans)}
+ header{display:flex;align-items:center;gap:16px;padding:20px 24px;border-bottom:1px solid var(--linea);background:#fff}
+ header img{height:26px} header a{color:var(--azul-acero);font-weight:700;text-decoration:none}
+ main{max-width:1180px;margin:0 auto;padding:32px 16px}
+ h1{font:var(--text-web-h2);color:var(--azul);margin:0 0 8px} .nota{color:var(--tinta-suave);margin:0 0 24px;max-width:70ch;line-height:1.55}
+ .lienzo{background:#fff;border:1px solid var(--linea);border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--sombra-claro)}
+ .doc{margin-top:28px;line-height:1.6;max-width:75ch}
+</style></head>
+<body><header><a href="../../"><img src="../../assets/logos/becoach-azul.svg" alt="BeCoach"></a><a href="../../">← Manual</a></header>
+<main><h1>Cover</h1><p class="nota"></p><div class="lienzo">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;800&display=swap">
+<div class="cover">
+  <!--
+    Bloques: azul (220 × 276, la losa de marca), azul-alto (200 × 156), brasa (120 × 104), azul-hielo (64 × 104); esquinas radius-lg (28).
+    Arreglo: una losa alta con satélites que se salen por el borde derecho e inferior, como las tarjetas del lienzo.
+    Patrón: arcos de órbita (motivo literal: la promesa que gira por su ciclo y la ilustración orbital de las portadas), 3 arcos en nube sobre la losa.
+    Escalas: separaciones de 16 px (space-2) y 24 px (space-3); radios radius-lg; arcos a 36 px (space-4) de paso.
+  -->
+  <svg class="arte" viewBox="480 0 480 300" width="480" height="300" aria-hidden="true">
+    <rect class="b1 r" x="520" y="24" width="220" height="300"/>
+    <rect class="b2 r" x="756" y="24" width="232" height="156"/>
+    <rect class="b3 r" x="756" y="196" width="120" height="128"/>
+    <rect class="b4 r" x="892" y="196" width="96" height="128"/>
+    <path class="arco" d="M556 240 A 74 74 0 0 1 704 240"/>
+    <path class="arco" d="M592 240 A 38 38 0 0 1 668 240"/>
+    <path class="arco tenue" d="M520 240 A 110 110 0 0 1 740 240"/>
+  </svg>
+  <div class="texto">
+    <h1>BeCoach</h1>
+    <p>Azul como base, Brasa como foco. Manual de marca v2.</p>
+  </div>
+</div>
+<style>
+body{margin:0;background:var(--fondo)}
+.cover{position:relative;width:960px;height:300px;overflow:hidden;background:var(--fondo);font-family:var(--font-sans)}
+.arte{position:absolute;left:480px;top:0}
+.r{rx:var(--radius-lg);ry:var(--radius-lg)}
+.b1{fill:var(--azul)}.b2{fill:var(--azul-alto)}.b3{fill:var(--brasa)}.b4{fill:var(--azul-hielo)}
+.arco{fill:none;stroke:var(--nube);stroke-width:3;stroke-linecap:round}.tenue{opacity:.35}
+[data-theme="dark"] .b1{fill:var(--azul-alto)}[data-theme="dark"] .b2{fill:var(--azul-luz)}
+.texto{position:absolute;left:40px;bottom:36px;width:420px}
+h1{margin:0;font-size:96px;line-height:.95;font-weight:800;letter-spacing:-3px;color:var(--logo)}
+.texto p{margin:22px 0 0;font-size:14px;font-weight:600;color:var(--texto-suave)}
+</style>
+<script></script>
+
+</div><div class="doc" id="doc"></div></main>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script>fetch("../../manual/componentes/Cover.md").then(r=>r.ok?r.text():"").then(t=>{if(t&&window.marked)document.getElementById("doc").innerHTML=marked.parse(t)}).catch(()=>{})</script>
+</body></html>

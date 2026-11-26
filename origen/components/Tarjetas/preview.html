@@ -1,0 +1,24 @@
+<!-- @dsCard group="Superficies" height=560 subtitle="Cristal, claro, azul, Brasa y foco" -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@1,500&family=Manrope:wght@400..800&display=swap">
+<div class="escala"><div class="etapa" style="width:960px"><div class="w">
+  <div class="fila fondo">
+    <div class="t cristal"><div class="baldosa ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg></div><h3>cristal</h3><p>Translúcida sobre oscuro.</p></div>
+    <div class="t cristal foco"><div class="baldosa ic" style="color:var(--brasa)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div><h3>cristal foco</h3><p>El único foco de la pieza.</p></div>
+    <div class="t panelbox cristal"><div class="panel pi"><p>panel interior</p></div><h3>cristal + panel</h3></div>
+  </div>
+  <div class="fila fondo-claro">
+    <div class="t claro"><div class="baldosa ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></div><h3>claro</h3><p class="s">Blanca Mac sobre claro.</p></div>
+    <div class="t azul"><div class="baldosa ic" style="background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.05));border-color:rgba(255,255,255,.18);color:var(--azul-hielo)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/><circle cx="12" cy="5" r="3"/></svg></div><h3>azul</h3><p style="color:var(--gris-hielo)">Destaca sin usar Brasa.</p></div>
+    <div class="t brasa"><div class="baldosa ic" style="background:rgba(255,255,255,.28);border-color:rgba(255,255,255,.4);color:var(--tinta)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div><h3>brasa</h3><p>El foco relleno. Texto en tinta.</p></div>
+  </div>
+</div></div></div>
+<style>.escala{position:relative;width:100%;overflow:hidden}.etapa{display:flow-root;transform-origin:0 0;margin:0 auto}
+body{margin:0;font-family:var(--font-sans)}
+.fila{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:28px}
+.t{padding:22px;display:flex;flex-direction:column;gap:8px;min-height:200px}
+.t h3{margin:8px 0 0;font-size:22px;font-weight:800;letter-spacing:-.4px}
+.t p{margin:0;font-size:15px;font-weight:600;opacity:.85}.t p.s{color:var(--tinta-suave);opacity:1}
+.ic{width:56px;height:56px;border-radius:16px}.ic svg{width:28px;height:28px}
+.pi{padding:16px;height:96px;display:flex;align-items:center}.pi p{color:var(--gris-hielo)}
+</style>
+<script>{const e=document.querySelector(".escala"),l=e.firstElementChild,W=parseFloat(l.style.width);const f=()=>{const s=Math.min(1,e.clientWidth/W);l.style.transform=s<1?"scale("+s+")":"";l.style.marginLeft=s<1?"0":"";e.style.height=(l.offsetHeight*s)+"px"};const ro=new ResizeObserver(f);ro.observe(e);ro.observe(l);if(document.fonts)document.fonts.ready.then(f);f();}</script>
