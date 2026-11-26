@@ -17,14 +17,18 @@
   .barra nav { display: flex; gap: 18px; flex-wrap: wrap; font: var(--text-web-pequeno); }
   .barra nav a { text-decoration: none; color: var(--tinta-suave); }
   .barra nav a:hover { color: var(--azul); }
-  .portada { padding: 72px 16px 56px; }
-  .portada .in, main { max-width: 1120px; margin: 0 auto; }
-  .portada h1 { font: var(--text-web-h1); letter-spacing: -1.2px; margin: 0 0 14px; color: #fff; max-width: 18ch; }
-  .portada h1 em { font-style: normal; color: var(--brasa); }
-  .portada p { color: var(--gris-hielo); max-width: 60ch; margin: 0 0 28px; }
-  .portada .acciones { display: flex; gap: 12px; flex-wrap: wrap; }
-  .portada .acciones a { text-decoration: none; }
-  main { padding: 48px 16px 80px; }
+  /* Hero. Se llama "hero" y no "portada": .portada ya es un estilo de texto de diapositiva en becoach.css (120 px). */
+  .hero { padding: 88px 24px 72px; color: #fff; font: var(--text-web-cuerpo); letter-spacing: normal; }
+  .hero .in, main { max-width: 1120px; margin: 0 auto; }
+  .hero h1 { font: 800 clamp(36px, 5.2vw, 60px)/1.04 var(--font-sans); letter-spacing: -1.6px; margin: 0 0 18px; color: #fff; max-width: 16ch; text-wrap: balance; }
+  .hero h1 em { font-style: normal; color: #fff; } /* El nombre de la marca nunca va en Brasa; el único foco Brasa es el botón principal. */
+  .hero p { font: 500 19px/1.55 var(--font-sans); color: var(--gris-hielo); max-width: 56ch; margin: 0 0 32px; }
+  .hero .acciones { display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero .acciones .boton { text-decoration: none; min-height: 48px; padding: 0 22px; letter-spacing: normal; white-space: nowrap; }
+  .hero .acciones .boton-vidrio { background: rgba(255,255,255,.08); color: #fff; border: 1px solid rgba(255,255,255,.22); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+  .hero .acciones .boton-vidrio:hover { background: rgba(255,255,255,.14); }
+  .hero .acciones .boton-brasa:hover { filter: brightness(1.04); }
+  main { padding: 48px 24px 80px; }
   h2.sec { font: var(--text-web-h2); color: var(--azul); margin: 56px 0 18px; }
   .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
   .ficha { display: block; padding: 20px; background: #fff; border: 1px solid var(--linea); border-radius: var(--radius-md);
@@ -61,13 +65,14 @@
   </nav>
 </header>
 
-<section class="portada fondo">
+<section class="hero fondo">
   <div class="in">
     <h1>Manual de marca y diseño de <em>BeCoach</em></h1>
     <p>La fuente única de la marca: logo, color, tipografía, superficies y aplicaciones. Todo lo que sale con la marca —clases, videos, reels, landings, la plataforma, papelería y merch— se hace desde aquí.</p>
     <div class="acciones">
-      <a class="boton boton-brasa" href="manual-completo.md">Manual completo (texto)</a>
-      <a class="boton boton-claro" href="tokens/tokens.json">tokens.json</a>
+      <a class="boton boton-brasa" href="#manual">Ver el manual</a>
+      <a class="boton boton-vidrio" href="#logos">Descargar logos</a>
+      <a class="boton boton-vidrio" href="manual-completo.md">Manual en texto (.md)</a>
     </div>
   </div>
 </section>
