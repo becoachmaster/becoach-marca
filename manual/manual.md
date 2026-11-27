@@ -1,15 +1,15 @@
 # BeCoach
 
-Manual de marca de BeCoach (Arquitectura del Ser), versión 2.2, vigente desde el 2026-11-26. La marca pasa de los tonos tierra y café al **azul**, y mantiene la **Brasa** (el naranja) como color del foco. Su estilo es Mac limpio: superficies claras, bordes finos, sombras suaves y mucho aire.
+Manual de marca de BeCoach (Arquitectura del Ser), versión 2.3, vigente desde el 2026-11-27. La marca pasa de los tonos tierra y café al **azul**, y mantiene la **Brasa** (el naranja) como color del foco. Su estilo es Mac limpio: superficies claras, bordes finos, sombras suaves y mucho aire.
 
 Aplica a todo lo que sale con la marca: clases en vivo, videos, reels, landing pages, la plataforma app.becoach.pro, papelería y merch. El manual va de lo básico a lo complejo, y cada aplicación tiene su ejemplo en vivo en «Componentes».
 
 ## Lo esencial en cinco reglas
 
 1. **El logo es azul.** «BeCoach» va en azul `#1E2A4E` sobre claro y en blanco sobre azul. Nunca en Brasa.
-2. **Brasa aparece una sola vez por pieza:** es el foco o la acción principal, nunca decoración.
+2. **Brasa aparece una sola vez por pieza:** es el foco o la acción principal, nunca decoración. En los reels y videos puede repetirse (la píldora del subtítulo, la palabra clave, el foco de una tarjeta), sin exagerar: ver «Redes».
 3. **Los degradados van de un tono a su paso más oscuro, dentro de la misma familia.** Azul con azul, Brasa con Brasa; jamás se mezclan.
-4. **El texto debe leerse:** contraste de 4.5:1 como mínimo (3:1 desde 24 px). Sobre Brasa se escribe en tinta, nunca en blanco.
+4. **El texto debe leerse:** contraste de 4.5:1 como mínimo (3:1 desde 24 px). Sobre Brasa se escribe en tinta, nunca en blanco; la única excepción es la píldora del subtítulo en reels y videos, con texto blanco de 24 px o más (3.1:1).
 5. **El aire es parte de la marca:** una idea por pieza, márgenes amplios y nada de relleno decorativo.
 
 ## Esencia y voz
@@ -112,7 +112,7 @@ En una pieza, el **60 %** es azul o nube (el fondo), el **30 %** son blancos y c
 
 ### Combinaciones prohibidas
 
-Blanco sobre Brasa (3.1:1), Brasa como texto sobre claro (2.9:1), azul acero sobre azul (2.0:1), azul hielo sobre claro (1.8:1), Brasa como texto sobre azul alto (3.3:1), y los colores de estado junto a la Brasa.
+Blanco sobre Brasa (3.1:1; solo se admite en la píldora del subtítulo de los videos, a 24 px o más), Brasa como texto sobre claro (2.9:1), azul acero sobre azul (2.0:1), azul hielo sobre claro (1.8:1), Brasa como texto sobre azul alto (3.3:1), y los colores de estado junto a la Brasa.
 
 ### Accesibilidad
 
@@ -211,5 +211,6 @@ El lienzo es de 1920 × 1080 con margen de 110 px. **La zona de la cámara (x > 
 | 2 | 2026-11-26 | Paleta azul, logo en azul, estilo Mac limpio y aplicaciones |
 | 2.1 | 2026-11-26 | Degradados de una sola familia, roles, colores de estado, CMYK de referencia, voz y tono, alianzas y accesibilidad |
 | 2.2 | 2026-11-26 | Gráficos y datos (tres series con degradado, claro y oscuro, escala secuencial), vidrio y títulos de diapositiva |
+| 2.3 | 2026-11-27 | Reels y videos: la Brasa puede repetirse con cuidado, píldora del subtítulo en Brasa, zona libre de la app y la diapositiva siempre intercalada con la cámara |
 
 Responsable de la marca: Gio (Fredy Giovanny Moreno Torres). Cualquier pieza que no esté cubierta aquí se consulta antes de publicarla.

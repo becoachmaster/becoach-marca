@@ -5,7 +5,7 @@ Cómo se aplica la marca en cada pieza. Cada aplicación tiene su ejemplo en viv
 ## Reglas comunes
 
 - **Logo azul** sobre claro y **logo blanco** sobre azul u oscuro. Nunca en Brasa.
-- **Un solo foco Brasa** por pieza: una línea, una palabra, un botón o un detalle.
+- **Un solo foco Brasa** por pieza: una línea, una palabra, un botón o un detalle. En reels y videos puede repetirse con cuidado (ver «Redes»).
 - **Degradados de dos tonos de la misma familia** (azul con azul, Brasa con Brasa), del tono a su paso más oscuro. Offset e impresión digital los aceptan; bordado, serigrafía, vinilo y grabado van en colores planos.
 - **Tipografía:** Manrope en todo. En Word o Google Docs, si no está instalada, usa Arial y pide Manrope para la versión final.
 
@@ -34,7 +34,7 @@ Cómo se aplica la marca en cada pieza. Cada aplicación tiene su ejemplo en viv
 |---|---|---|
 | Post | 1080 × 1080 | Una frase, una palabra en Brasa, logotipo abajo a la izquierda |
 | Carrusel | 1080 × 1350 | La primera tarjeta en azul, las interiores en claro y la última con la acción |
-| Historia y reel | 1080 × 1920 | 250 px libres arriba y 340 px abajo |
+| Historia y reel | 1080 × 1920 | 250 px libres arriba y 340 px abajo (solo video o fondo); la diapositiva siempre intercalada con la cámara; píldora del subtítulo en Brasa |
 | Miniatura de YouTube | 1280 × 720 | 4 a 6 palabras, etiqueta Brasa, isotipo en la esquina |
 | Avatar y favicon | 1:1 | Isotipo azul sobre blanco |
 | Firma de correo | 600 px de ancho | Isotipo de 56 px, nombre en azul y una banda opcional de la campaña |

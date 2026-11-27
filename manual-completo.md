@@ -6,16 +6,16 @@ Enlace permanente: https://marca.becoach.pro
 
 # BeCoach
 
-Manual de marca de BeCoach (Arquitectura del Ser), versión 2.2, vigente desde el 2026-11-26. La marca pasa de los tonos tierra y café al **azul**, y mantiene la **Brasa** (el naranja) como color del foco. Su estilo es Mac limpio: superficies claras, bordes finos, sombras suaves y mucho aire.
+Manual de marca de BeCoach (Arquitectura del Ser), versión 2.3, vigente desde el 2026-11-27. La marca pasa de los tonos tierra y café al **azul**, y mantiene la **Brasa** (el naranja) como color del foco. Su estilo es Mac limpio: superficies claras, bordes finos, sombras suaves y mucho aire.
 
 Aplica a todo lo que sale con la marca: clases en vivo, videos, reels, landing pages, la plataforma app.becoach.pro, papelería y merch. El manual va de lo básico a lo complejo, y cada aplicación tiene su ejemplo en vivo en «Componentes».
 
 ## Lo esencial en cinco reglas
 
 1. **El logo es azul.** «BeCoach» va en azul `#1E2A4E` sobre claro y en blanco sobre azul. Nunca en Brasa.
-2. **Brasa aparece una sola vez por pieza:** es el foco o la acción principal, nunca decoración.
+2. **Brasa aparece una sola vez por pieza:** es el foco o la acción principal, nunca decoración. En los reels y videos puede repetirse (la píldora del subtítulo, la palabra clave, el foco de una tarjeta), sin exagerar: ver «Redes».
 3. **Los degradados van de un tono a su paso más oscuro, dentro de la misma familia.** Azul con azul, Brasa con Brasa; jamás se mezclan.
-4. **El texto debe leerse:** contraste de 4.5:1 como mínimo (3:1 desde 24 px). Sobre Brasa se escribe en tinta, nunca en blanco.
+4. **El texto debe leerse:** contraste de 4.5:1 como mínimo (3:1 desde 24 px). Sobre Brasa se escribe en tinta, nunca en blanco; la única excepción es la píldora del subtítulo en reels y videos, con texto blanco de 24 px o más (3.1:1).
 5. **El aire es parte de la marca:** una idea por pieza, márgenes amplios y nada de relleno decorativo.
 
 ## Esencia y voz
@@ -118,7 +118,7 @@ En una pieza, el **60 %** es azul o nube (el fondo), el **30 %** son blancos y c
 
 ### Combinaciones prohibidas
 
-Blanco sobre Brasa (3.1:1), Brasa como texto sobre claro (2.9:1), azul acero sobre azul (2.0:1), azul hielo sobre claro (1.8:1), Brasa como texto sobre azul alto (3.3:1), y los colores de estado junto a la Brasa.
+Blanco sobre Brasa (3.1:1; solo se admite en la píldora del subtítulo de los videos, a 24 px o más), Brasa como texto sobre claro (2.9:1), azul acero sobre azul (2.0:1), azul hielo sobre claro (1.8:1), Brasa como texto sobre azul alto (3.3:1), y los colores de estado junto a la Brasa.
 
 ### Accesibilidad
 
@@ -217,6 +217,7 @@ El lienzo es de 1920 × 1080 con margen de 110 px. **La zona de la cámara (x > 
 | 2 | 2026-11-26 | Paleta azul, logo en azul, estilo Mac limpio y aplicaciones |
 | 2.1 | 2026-11-26 | Degradados de una sola familia, roles, colores de estado, CMYK de referencia, voz y tono, alianzas y accesibilidad |
 | 2.2 | 2026-11-26 | Gráficos y datos (tres series con degradado, claro y oscuro, escala secuencial), vidrio y títulos de diapositiva |
+| 2.3 | 2026-11-27 | Reels y videos: la Brasa puede repetirse con cuidado, píldora del subtítulo en Brasa, zona libre de la app y la diapositiva siempre intercalada con la cámara |
 
 Responsable de la marca: Gio (Fredy Giovanny Moreno Torres). Cualquier pieza que no esté cubierta aquí se consulta antes de publicarla.
 
@@ -227,7 +228,7 @@ Cómo se aplica la marca en cada pieza. Cada aplicación tiene su ejemplo en viv
 ## Reglas comunes
 
 - **Logo azul** sobre claro y **logo blanco** sobre azul u oscuro. Nunca en Brasa.
-- **Un solo foco Brasa** por pieza: una línea, una palabra, un botón o un detalle.
+- **Un solo foco Brasa** por pieza: una línea, una palabra, un botón o un detalle. En reels y videos puede repetirse con cuidado (ver «Redes»).
 - **Degradados de dos tonos de la misma familia** (azul con azul, Brasa con Brasa), del tono a su paso más oscuro. Offset e impresión digital los aceptan; bordado, serigrafía, vinilo y grabado van en colores planos.
 - **Tipografía:** Manrope en todo. En Word o Google Docs, si no está instalada, usa Arial y pide Manrope para la versión final.
 
@@ -256,7 +257,7 @@ Cómo se aplica la marca en cada pieza. Cada aplicación tiene su ejemplo en viv
 |---|---|---|
 | Post | 1080 × 1080 | Una frase, una palabra en Brasa, logotipo abajo a la izquierda |
 | Carrusel | 1080 × 1350 | La primera tarjeta en azul, las interiores en claro y la última con la acción |
-| Historia y reel | 1080 × 1920 | 250 px libres arriba y 340 px abajo |
+| Historia y reel | 1080 × 1920 | 250 px libres arriba y 340 px abajo (solo video o fondo); la diapositiva siempre intercalada con la cámara; píldora del subtítulo en Brasa |
 | Miniatura de YouTube | 1280 × 720 | 4 a 6 palabras, etiqueta Brasa, isotipo en la esquina |
 | Avatar y favicon | 1:1 | Isotipo azul sobre blanco |
 | Firma de correo | 600 px de ancho | Isotipo de 56 px, nombre en azul y una banda opcional de la campaña |
@@ -336,16 +337,6 @@ Quien lo usa pone el contenido. En Claude Docs y Word aplica los mismos colores 
 
 Quien la usa pone sus datos reales; el teléfono del ejemplo es de muestra.
 
-## Fondo de Zoom
-
-Fondo virtual de 1920 × 1080 para Zoom, Meet y Teams.
-
-- **Fondo:** `fondo` (azul con luz azul y un resplandor Brasa suave), con arcos de órbita en azul hielo a baja opacidad.
-- **Logotipo** blanco arriba a la derecha, a 330 px de ancho, y debajo la web en gris hielo. Al activarlo, Zoom refleja la imagen en tu vista, pero los demás la ven bien.
-- **Centro libre:** la persona tapa el centro, así que no pongas nada importante ahí.
-
-La silueta del ejemplo solo marca dónde queda la persona; no forma parte del fondo.
-
 ## Fondos
 
 Los cuatro fondos de diapositiva, que van como clase del `<section>`; cada uno es un degradado de dos tonos de la misma familia.
@@ -356,6 +347,16 @@ Los cuatro fondos de diapositiva, que van como clase del `<section>`; cada uno e
 - `fondo-niebla`: claro azulado para las preguntas de apertura.
 
 Alterna oscuros y claros. Quien usa el fondo aporta el contenido y respeta la zona de la cámara (x > 1360 px, y < 340 px).
+
+## Fondo de Zoom
+
+Fondo virtual de 1920 × 1080 para Zoom, Meet y Teams.
+
+- **Fondo:** `fondo` (azul con luz azul y un resplandor Brasa suave), con arcos de órbita en azul hielo a baja opacidad.
+- **Logotipo** blanco arriba a la derecha, a 330 px de ancho, y debajo la web en gris hielo. Al activarlo, Zoom refleja la imagen en tu vista, pero los demás la ven bien.
+- **Centro libre:** la persona tapa el centro, así que no pongas nada importante ahí.
+
+La silueta del ejemplo solo marca dónde queda la persona; no forma parte del fondo.
 
 ## Logo
 
@@ -410,7 +411,9 @@ Para propuestas comerciales en PowerPoint o en el tipo Slides, aplica los mismos
 Piezas para Instagram, Facebook, LinkedIn, TikTok y YouTube.
 
 - **Post (1080 × 1080) y carrusel (1080 × 1350):** fondo `fondo` o `fondo-claro`, una frase corta con una sola palabra en Brasa (`brillo` sobre azul, Brasa profunda sobre claro) y el logotipo abajo a la izquierda, a un 25 % del ancho.
-- **Historia y reel (1080 × 1920):** deja libres 250 px arriba y 340 px abajo para la interfaz de la app. El botón de acción va en Brasa.
+- **Historia y reel (1080 × 1920):** deja libres 250 px arriba y 340 px abajo para la interfaz de la app: ahí solo va video o fondo, nunca texto, tarjetas ni la diapositiva. El botón de acción va en Brasa.
+- **Reels de clase y videos:** la Brasa puede aparecer varias veces (la píldora que sigue la palabra del subtítulo, la palabra clave, el aro de la cámara, el foco de una tarjeta), pero sin exagerar: si todo brilla, nada es foco. La píldora del subtítulo va en Brasa con el texto en blanco a 24 px o más. Sobre fondo claro, la Brasa como texto va en Brasa profunda.
+- **La diapositiva nunca va sola en un video:** se intercala con la cámara de Gio, o va junto a ella, para que el video tenga movimiento y no quede en puro texto e imágenes fijas.
 - **Miniatura de YouTube (1280 × 720):** 4 a 6 palabras en nube, una etiqueta `brasa` y el isotipo blanco en una esquina.
 - **Avatar:** isotipo azul sobre blanco.
 
@@ -480,7 +483,7 @@ Así pasa cada color viejo a la paleta nueva. Brasa no cambia.
 
 Las clases ya dictadas (001 a 006) conservan su estilo tierra.
 
-# Paleta BeCoach (manual v2.2)
+# Paleta BeCoach (manual v2.3)
 
 Manual completo: https://marca.becoach.pro · tokens: https://marca.becoach.pro/tokens/tokens.json
 

@@ -1,5 +1,23 @@
 # Cambios del manual de marca
 
+## 2.3 · 2026-11-27
+
+Precisiones de Gio para reels y videos (editadas en Claude Design e importadas aquí; solo texto, sin tokens nuevos).
+
+- **Brasa en reels y videos:** puede repetirse con cuidado (la píldora del subtítulo, la palabra clave, el aro de la
+  cámara, el foco de una tarjeta); si todo brilla, nada es foco. La píldora del subtítulo va en Brasa con texto blanco
+  a 24 px o más (3.1:1), la única excepción a «sobre Brasa, tinta».
+- **Zona de la app** en historias y reels: en los 250 px de arriba y los 340 de abajo solo va video o fondo.
+- **La diapositiva nunca va sola en un video:** se intercala con la cámara de Gio o va junto a ella.
+
+Aplicado ese día en:
+- clases-a-contenido: el sándwich alterna diapositiva y cámara; todas las plantillas respetan la zona de la app;
+  Brasa profunda como texto sobre claro; velos claros en nube (quedaban tonos tierra de la v1).
+- `becoach-platform/packages/cristal/marco.md` y su copia en clases-a-contenido.
+
+Ojo: en Claude Design el token `sombra-oscuro` figura como `0 28px 70px #05081240` (opacidad 0.25); el aprobado y el que
+usa este repositorio es `rgba(5,8,18,0.55)`. Conviene corregirlo allá antes de la próxima importación.
+
 ## 2.2 · 2026-11-26
 
 - **Gráficos y datos:** paleta propia de tres series (`dato-azul`, `dato-brasa` como foco, `dato-turquesa`), cada una
