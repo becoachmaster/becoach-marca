@@ -1,5 +1,21 @@
 # Cambios del manual de marca
 
+## 2.4.1 · 2026-12-02
+
+Ajustes de Gio sobre el primer reel renderizado con el motor (que volvió a verse de principiante):
+
+- **Siempre movimiento:** algo nuevo entra o cambia al menos cada 2 s; Gio hablando a cámara cuenta como movimiento.
+- **La cámara no va siempre:** se alternan planos de cámara, solo gráfico y solo texto.
+- **Plan de planos sin artefacto en producción** (unos 15 reels por clase): el storyboard visual queda para estilos nuevos y pruebas.
+- **Un solo diseño:** el storyboard, la hoja de estilo de video y el reel renderizado se ven igual.
+
+Aplicado ese día en:
+- clases-a-contenido: plantilla única `estilos/v2.html` con `estilos/v2.css` y `scripts/v2.py` (titular, tabla, chat y órbita,
+  con y sin cámara), reels de varios planos (`planos` en `clips.json`, `limpiar_clips.py render`) y aviso en el render si hay
+  más de 2 s sin movimiento nuevo.
+- `becoach-platform/packages/cristal/marco.md` y su copia.
+- Hoja de estilo de video en Claude Design: los reels rehechos con el diseño v2.
+
 ## 2.4 · 2026-12-02
 
 Reels y video vertical, sistema v2 (editado en Claude Design e importado aquí). Gio lo aprobó sobre el storyboard del reel

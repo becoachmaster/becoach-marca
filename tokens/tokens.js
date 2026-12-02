@@ -1,7 +1,7 @@
 // BeCoach · manual de marca · https://marca.becoach.pro
 // Generado por scripts/construir.py desde tokens/tokens.json. No lo edites a mano.
 export const marca = {
-  "version": "2.4",
+  "version": "2.4.1",
   "url": "https://marca.becoach.pro",
   "color": {
     "brasa-alta": "#FF7A45",
