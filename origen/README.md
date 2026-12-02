@@ -1,6 +1,6 @@
 # BeCoach
 
-Manual de marca de BeCoach (Arquitectura del Ser), versión 2.4.1, vigente desde el 2026-12-02. La marca pasa de los tonos tierra y café al **azul**, y mantiene la **Brasa** (el naranja) como color del foco. Su estilo es Mac limpio: superficies claras, bordes finos, sombras suaves y mucho aire.
+Manual de marca de BeCoach (Arquitectura del Ser), versión 2.5, vigente desde el 2026-12-02. La marca pasa de los tonos tierra y café al **azul**, y mantiene la **Brasa** (el naranja) como color del foco. Su estilo es Mac limpio: superficies claras, bordes finos, sombras suaves y mucho aire.
 
 Aplica a todo lo que sale con la marca: clases en vivo, videos, reels, landing pages, la plataforma app.becoach.pro, papelería y merch. El manual va de lo básico a lo complejo, y cada aplicación tiene su ejemplo en vivo en «Componentes».
 
@@ -214,5 +214,6 @@ El lienzo es de 1920 × 1080 con margen de 110 px. **La zona de la cámara (x > 
 | 2.3 | 2026-11-27 | Reels y videos: la Brasa puede repetirse con cuidado, píldora del subtítulo en Brasa, zona libre de la app y la diapositiva siempre intercalada con la cámara |
 | 2.4 | 2026-12-02 | Reels y video v2: retícula vertical, escala tipográfica `reel-*`, ritmo de luz, paneles claros sobre azul, componentes de interfaz, sin nombre ni marca por defecto y storyboard aprobado antes de animar |
 | 2.4.1 | 2026-12-02 | Reels: siempre movimiento (algo nuevo cada 2 s), la cámara no va siempre, plan de planos sin artefacto en producción y un solo diseño para el storyboard, la hoja y el video |
+| 2.5 | 2026-12-02 | Reels: los gráficos salen del guion (piezas componibles en vez de estilos fijos), revisión de diseño de cada plano y variedad en la tanda |
 
 Responsable de la marca: Gio (Fredy Giovanny Moreno Torres). Cualquier pieza que no esté cubierta aquí se consulta antes de publicarla.

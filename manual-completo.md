@@ -6,7 +6,7 @@ Enlace permanente: https://marca.becoach.pro
 
 # BeCoach
 
-Manual de marca de BeCoach (Arquitectura del Ser), versión 2.4.1, vigente desde el 2026-12-02. La marca pasa de los tonos tierra y café al **azul**, y mantiene la **Brasa** (el naranja) como color del foco. Su estilo es Mac limpio: superficies claras, bordes finos, sombras suaves y mucho aire.
+Manual de marca de BeCoach (Arquitectura del Ser), versión 2.5, vigente desde el 2026-12-02. La marca pasa de los tonos tierra y café al **azul**, y mantiene la **Brasa** (el naranja) como color del foco. Su estilo es Mac limpio: superficies claras, bordes finos, sombras suaves y mucho aire.
 
 Aplica a todo lo que sale con la marca: clases en vivo, videos, reels, landing pages, la plataforma app.becoach.pro, papelería y merch. El manual va de lo básico a lo complejo, y cada aplicación tiene su ejemplo en vivo en «Componentes».
 
@@ -220,6 +220,7 @@ El lienzo es de 1920 × 1080 con margen de 110 px. **La zona de la cámara (x > 
 | 2.3 | 2026-11-27 | Reels y videos: la Brasa puede repetirse con cuidado, píldora del subtítulo en Brasa, zona libre de la app y la diapositiva siempre intercalada con la cámara |
 | 2.4 | 2026-12-02 | Reels y video v2: retícula vertical, escala tipográfica `reel-*`, ritmo de luz, paneles claros sobre azul, componentes de interfaz, sin nombre ni marca por defecto y storyboard aprobado antes de animar |
 | 2.4.1 | 2026-12-02 | Reels: siempre movimiento (algo nuevo cada 2 s), la cámara no va siempre, plan de planos sin artefacto en producción y un solo diseño para el storyboard, la hoja y el video |
+| 2.5 | 2026-12-02 | Reels: los gráficos salen del guion (piezas componibles en vez de estilos fijos), revisión de diseño de cada plano y variedad en la tanda |
 
 Responsable de la marca: Gio (Fredy Giovanny Moreno Torres). Cualquier pieza que no esté cubierta aquí se consulta antes de publicarla.
 
@@ -438,6 +439,9 @@ Vigente desde el 2026-12-02. Gio lo aprobó sobre el storyboard del reel «Tu eq
 - **Sin nombre ni marca por defecto:** el nombre público (Gio Moreno) y el logo de BeCoach no van en los reels, porque la cuenta ya los muestra. Se agregan solo si Gio lo pide para una pieza.
 - **Proceso:** guion y transcripción con tiempos y luego el plan de planos. Para estilos nuevos o pruebas, se hacen además 3 o 4 style frames y un storyboard visual que Gio aprueba. En producción (unos 15 reels por clase), el plan va como datos del clip, sin artefacto, para no gastar tokens. Nada se anima sin plan.
 - **Un solo diseño:** el storyboard, la hoja de estilo de video y el reel renderizado deben verse igual. Las medidas viven en el sistema de cristal y en las plantillas v2 de clases-a-contenido.
+- **Los gráficos salen del guion, no de un menú:** la marca es fija (retícula, escala, paleta, paneles blancos sobre azul, ritmo de luz, movimiento); lo que se ve en cada plano se diseña para lo que Gio dice en ese momento. Una cifra se vuelve un contador, una reunión cancelada un calendario tachado, lo que alguien escribe un mensaje que se teclea, un juicio frente a un hecho una comparación. Los reels se componen con **piezas** (contador, barras, dona, línea, personas, lista que se tacha, comparación, cambio de idea, tarjetas, notificación, chat, correo, calendario, línea de tiempo, flujo con ciclo, medidor, cita, ícono, mensaje que se escribe) o con diseño propio sobre las mismas clases. Los estilos fijos (titular, tabla, chat, órbita) son recetas, no el límite.
+- **Cada plano se revisa contra la marca:** todo dentro de la retícula y de las zonas libres, texto de 24 px o más, contraste suficiente, piezas sin encimarse, nada sobre la cara, máximo 5 piezas y unas 40 palabras en pantalla. Datos solo verificables, con la fuente en pantalla.
+- **Variedad:** dos planos seguidos no repiten la misma composición, y en una tanda (unos 15 reels por clase, más los videos grabados aparte) ninguna composición aparece más de tres veces.
 
 ## Tarjeta de presentación
 
@@ -503,7 +507,7 @@ Así pasa cada color viejo a la paleta nueva. Brasa no cambia.
 
 Las clases ya dictadas (001 a 006) conservan su estilo tierra.
 
-# Paleta BeCoach (manual v2.4.1)
+# Paleta BeCoach (manual v2.5)
 
 Manual completo: https://marca.becoach.pro · tokens: https://marca.becoach.pro/tokens/tokens.json
 

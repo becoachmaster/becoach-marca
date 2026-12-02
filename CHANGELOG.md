@@ -1,5 +1,23 @@
 # Cambios del manual de marca
 
+## 2.5 · 2026-12-02
+
+Gio, sobre la hoja de estilo: el sistema no se puede limitar a unos gráficos específicos. Con unos 15 reels por clase y los
+videos que graba aparte, los gráficos, las animaciones, las tablas y las tarjetas dependen del mensaje y del guion; la marca
+es la base.
+
+- **Los gráficos salen del guion, no de un menú:** cada plano se compone con piezas o con diseño propio sobre las clases de la marca.
+- **Revisión de diseño de cada plano** (retícula, zonas libres, tamaño mínimo, contraste, solapes, cara libre, cantidad de texto).
+- **Variedad en la tanda:** ninguna composición más de tres veces.
+
+Aplicado ese día en:
+- clases-a-contenido: estilo `libre` con `scripts/piezas.py` y `estilos/piezas.css`, `scripts/revisar_plan.py` (hoja por reel
+  e informe antes del render), revisor de diseño y aviso de frases que no aparecen en el render, regla de variedad y
+  transcripción automática de videos sueltos en `preparar_clase.py`.
+- `becoach-platform/packages/cristal`: `marco.md`, `movimiento.md` y `movimiento.js` (llenar, contar, teclear, apagar, latir,
+  aguja y `dice:frase#k`), y sus copias.
+- Hoja de estilo de video en Claude Design: cuadros 38 a 53 con ejemplos de piezas.
+
 ## 2.4.1 · 2026-12-02
 
 Ajustes de Gio sobre el primer reel renderizado con el motor (que volvió a verse de principiante):
