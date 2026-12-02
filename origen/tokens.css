@@ -101,6 +101,13 @@
   --text-web-h2: 800 32px/1.15 var(--font-sans); /* Títulos de sección. */
   --text-web-cuerpo: 500 17px/1.55 var(--font-sans); /* Texto corrido, máximo 70 caracteres por línea. */
   --text-web-pequeno: 600 14px/1.45 var(--font-sans); /* Datos, notas y pies. Nunca menos de 13 px. */
+  --text-reel-display: 800 164px/0.92 var(--font-sans); /* Titular principal del reel: el gancho o la frase ancla. */
+  --text-reel-titular: 800 112px/0.96 var(--font-sans); /* Titular secundario y remate. */
+  --text-reel-apoyo: 700 64px/1.08 var(--font-sans); /* Frase de apoyo o pregunta sobre el gráfico. */
+  --text-reel-cuerpo: 600 40px/1.3 var(--font-sans); /* Mensajes de chat y texto de tarjetas. */
+  --text-reel-interfaz: 700 34px/1.25 var(--font-sans); /* Rótulos de tablas, nombres y elementos de interfaz. */
+  --text-reel-meta: 600 26px/1.2 var(--font-sans); /* Datos secundarios, horas y apoyos. Nunca menos de 24 px. */
+  --text-reel-subtitulos: 800 54px/1.15 var(--font-sans); /* Subtítulos de la voz, con la píldora Brasa en la palabra que se dice. */
   --text-cita: italic 500 56px/1.2 var(--font-serif); /* Solo para la voz de otra persona o de una clase anterior. */
 }
 .portada {
@@ -172,6 +179,55 @@
   line-height: 1.45;
   font-weight: 600;
   letter-spacing: 0;
+}
+.reel-display {
+  font-family: var(--font-sans);
+  font-size: 164px;
+  line-height: 0.92;
+  font-weight: 800;
+  letter-spacing: -6.5px;
+}
+.reel-titular {
+  font-family: var(--font-sans);
+  font-size: 112px;
+  line-height: 0.96;
+  font-weight: 800;
+  letter-spacing: -4px;
+}
+.reel-apoyo {
+  font-family: var(--font-sans);
+  font-size: 64px;
+  line-height: 1.08;
+  font-weight: 700;
+  letter-spacing: -2px;
+}
+.reel-cuerpo {
+  font-family: var(--font-sans);
+  font-size: 40px;
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: -0.4px;
+}
+.reel-interfaz {
+  font-family: var(--font-sans);
+  font-size: 34px;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.4px;
+}
+.reel-meta {
+  font-family: var(--font-sans);
+  font-size: 26px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.reel-subtitulos {
+  font-family: var(--font-sans);
+  font-size: 54px;
+  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -1.2px;
 }
 .cita {
   font-family: var(--font-serif);

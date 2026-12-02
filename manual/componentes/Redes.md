@@ -10,3 +10,18 @@ Piezas para Instagram, Facebook, LinkedIn, TikTok y YouTube.
 - **Avatar:** isotipo azul sobre blanco.
 
 Una sola idea por pieza. Si hay foto (siempre de Gio), va con una capa azul encima, del 40 % al 70 %, para que el texto se lea.
+
+## Reels y video vertical · sistema v2
+
+Vigente desde el 2026-12-02. Gio lo aprobó sobre el storyboard del reel «Tu equipo es tu reflejo» (https://claude.ai/artifact/U6iLzqU2kjUQe2w36TEWP3). Aplica a reels, historias en video, cortes de clase y gráficos de video verticales (1080 × 1920).
+
+- **Retícula:** 96 px de margen a cada lado (888 de ancho útil) y 6 columnas de 128 px con 24 de medianil. Todo se alinea al borde izquierdo (x = 96) o al eje central (x = 540), en múltiplos de 8. Los textos y las tarjetas van entre y = 250 e y = 1580.
+- **Escala tipográfica de reels** (estilos `reel-*`): display de 164 px, titular de 112, frase de apoyo de 64, cuerpo de 40, interfaz de 34, meta de 26 y subtítulos de 54. Se usa una sola fuente: el contraste sale del tamaño, el peso y el interlineado (0,92 en display, con tracking negativo solo en tamaños grandes).
+- **Ritmo de luz:** nunca van más de dos planos seguidos con el mismo fondo, ni más de 6 s de azul sin un cambio. La cámara, el fondo claro (nube) o un panel blanco rompen la serie. El oscuro acompaña el problema y la tensión; el claro, el giro y la salida.
+- **Paneles claros sobre azul:** sobre fondo azul, los paneles de interfaz (tablas, chats, listas) van en blanco al estilo Mac, con borde `linea` y sombra larga. Nunca van azul sobre azul.
+- **Componentes de interfaz reales**, no tarjetas de plantilla: una tabla comparativa con encabezado y filas de 1 px; un chat con avatares de iniciales, hora y doble check; una órbita de nodos para «lo que haces vuelve a ti», y baldosas con íconos de trazo fino. Los nombres de las personas son inventados y genéricos.
+- **Profundidad:** el fondo oscuro lleva luz de azul luz, una viñeta suave y grano fino (6 %), sin formas decorativas.
+- **Movimiento:** las palabras entran cuando Gio las dice, con máscara o desenfoque (expo.out, 0,6 s), y salen rápido. Cada plano lleva un acercamiento lento (3 %). Las transiciones son por empuje, barrido de luz o zoom a través, nunca con un fundido simple entre planos. El detalle técnico está en el sistema de cristal (`marco.md` y `movimiento.md`).
+- **Planos con cámara:** hay tres planos base. Cámara completa para el gancho y las frases fuertes, pantalla dividida (cámara arriba, gráfico abajo) y gráfico con la cámara en una tarjeta de 300 × 400 con aro Brasa. Se cambia de plano cada 3 a 6 s, en los golpes de la voz.
+- **Sin nombre ni marca por defecto:** el nombre público (Gio Moreno) y el logo de BeCoach no van en los reels, porque la cuenta ya los muestra. Se agregan solo si Gio lo pide para una pieza.
+- **Proceso:** guion y transcripción con tiempos, luego 3 o 4 style frames y después el storyboard. Solo cuando Gio aprueba el storyboard se anima, se renderiza y se revisan los cuadros. Nada se anima sin storyboard aprobado.

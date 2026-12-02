@@ -6,7 +6,7 @@ Enlace permanente: https://marca.becoach.pro
 
 # BeCoach
 
-Manual de marca de BeCoach (Arquitectura del Ser), versión 2.3, vigente desde el 2026-11-27. La marca pasa de los tonos tierra y café al **azul**, y mantiene la **Brasa** (el naranja) como color del foco. Su estilo es Mac limpio: superficies claras, bordes finos, sombras suaves y mucho aire.
+Manual de marca de BeCoach (Arquitectura del Ser), versión 2.4, vigente desde el 2026-12-02. La marca pasa de los tonos tierra y café al **azul**, y mantiene la **Brasa** (el naranja) como color del foco. Su estilo es Mac limpio: superficies claras, bordes finos, sombras suaves y mucho aire.
 
 Aplica a todo lo que sale con la marca: clases en vivo, videos, reels, landing pages, la plataforma app.becoach.pro, papelería y merch. El manual va de lo básico a lo complejo, y cada aplicación tiene su ejemplo en vivo en «Componentes».
 
@@ -155,7 +155,7 @@ Los CMYK salen de una conversión colorimétrica con el perfil FOGRA39 (papel es
 | Texto en tarjeta | 32 a 56 px | 600 |
 | Etiquetas y ejes | 24 a 30 px | 800 |
 
-En web, el cuerpo va a 17 px; en impresos, a 10.5–11 pt. El mínimo es de 24 px en diapositivas, 13 px en web y 7 pt en impresos. Las etiquetas en mayúsculas llevan espaciado positivo y nunca pasan de cinco palabras.
+En reels y video vertical (1080 × 1920) se usa la escala `reel-*`, de 164 a 26 px (ver «Redes»). En web, el cuerpo va a 17 px; en impresos, a 10.5–11 pt. El mínimo es de 24 px en diapositivas, 13 px en web y 7 pt en impresos. Las etiquetas en mayúsculas llevan espaciado positivo y nunca pasan de cinco palabras.
 
 ## Superficies (estilo Mac limpio)
 
@@ -218,6 +218,7 @@ El lienzo es de 1920 × 1080 con margen de 110 px. **La zona de la cámara (x > 
 | 2.1 | 2026-11-26 | Degradados de una sola familia, roles, colores de estado, CMYK de referencia, voz y tono, alianzas y accesibilidad |
 | 2.2 | 2026-11-26 | Gráficos y datos (tres series con degradado, claro y oscuro, escala secuencial), vidrio y títulos de diapositiva |
 | 2.3 | 2026-11-27 | Reels y videos: la Brasa puede repetirse con cuidado, píldora del subtítulo en Brasa, zona libre de la app y la diapositiva siempre intercalada con la cámara |
+| 2.4 | 2026-12-02 | Reels y video v2: retícula vertical, escala tipográfica `reel-*`, ritmo de luz, paneles claros sobre azul, componentes de interfaz, sin nombre ni marca por defecto y storyboard aprobado antes de animar |
 
 Responsable de la marca: Gio (Fredy Giovanny Moreno Torres). Cualquier pieza que no esté cubierta aquí se consulta antes de publicarla.
 
@@ -337,6 +338,16 @@ Quien lo usa pone el contenido. En Claude Docs y Word aplica los mismos colores 
 
 Quien la usa pone sus datos reales; el teléfono del ejemplo es de muestra.
 
+## Fondo de Zoom
+
+Fondo virtual de 1920 × 1080 para Zoom, Meet y Teams.
+
+- **Fondo:** `fondo` (azul con luz azul y un resplandor Brasa suave), con arcos de órbita en azul hielo a baja opacidad.
+- **Logotipo** blanco arriba a la derecha, a 330 px de ancho, y debajo la web en gris hielo. Al activarlo, Zoom refleja la imagen en tu vista, pero los demás la ven bien.
+- **Centro libre:** la persona tapa el centro, así que no pongas nada importante ahí.
+
+La silueta del ejemplo solo marca dónde queda la persona; no forma parte del fondo.
+
 ## Fondos
 
 Los cuatro fondos de diapositiva, que van como clase del `<section>`; cada uno es un degradado de dos tonos de la misma familia.
@@ -347,16 +358,6 @@ Los cuatro fondos de diapositiva, que van como clase del `<section>`; cada uno e
 - `fondo-niebla`: claro azulado para las preguntas de apertura.
 
 Alterna oscuros y claros. Quien usa el fondo aporta el contenido y respeta la zona de la cámara (x > 1360 px, y < 340 px).
-
-## Fondo de Zoom
-
-Fondo virtual de 1920 × 1080 para Zoom, Meet y Teams.
-
-- **Fondo:** `fondo` (azul con luz azul y un resplandor Brasa suave), con arcos de órbita en azul hielo a baja opacidad.
-- **Logotipo** blanco arriba a la derecha, a 330 px de ancho, y debajo la web en gris hielo. Al activarlo, Zoom refleja la imagen en tu vista, pero los demás la ven bien.
-- **Centro libre:** la persona tapa el centro, así que no pongas nada importante ahí.
-
-La silueta del ejemplo solo marca dónde queda la persona; no forma parte del fondo.
 
 ## Logo
 
@@ -418,6 +419,21 @@ Piezas para Instagram, Facebook, LinkedIn, TikTok y YouTube.
 - **Avatar:** isotipo azul sobre blanco.
 
 Una sola idea por pieza. Si hay foto (siempre de Gio), va con una capa azul encima, del 40 % al 70 %, para que el texto se lea.
+
+## Reels y video vertical · sistema v2
+
+Vigente desde el 2026-12-02. Gio lo aprobó sobre el storyboard del reel «Tu equipo es tu reflejo» (https://claude.ai/artifact/U6iLzqU2kjUQe2w36TEWP3). Aplica a reels, historias en video, cortes de clase y gráficos de video verticales (1080 × 1920).
+
+- **Retícula:** 96 px de margen a cada lado (888 de ancho útil) y 6 columnas de 128 px con 24 de medianil. Todo se alinea al borde izquierdo (x = 96) o al eje central (x = 540), en múltiplos de 8. Los textos y las tarjetas van entre y = 250 e y = 1580.
+- **Escala tipográfica de reels** (estilos `reel-*`): display de 164 px, titular de 112, frase de apoyo de 64, cuerpo de 40, interfaz de 34, meta de 26 y subtítulos de 54. Se usa una sola fuente: el contraste sale del tamaño, el peso y el interlineado (0,92 en display, con tracking negativo solo en tamaños grandes).
+- **Ritmo de luz:** nunca van más de dos planos seguidos con el mismo fondo, ni más de 6 s de azul sin un cambio. La cámara, el fondo claro (nube) o un panel blanco rompen la serie. El oscuro acompaña el problema y la tensión; el claro, el giro y la salida.
+- **Paneles claros sobre azul:** sobre fondo azul, los paneles de interfaz (tablas, chats, listas) van en blanco al estilo Mac, con borde `linea` y sombra larga. Nunca van azul sobre azul.
+- **Componentes de interfaz reales**, no tarjetas de plantilla: una tabla comparativa con encabezado y filas de 1 px; un chat con avatares de iniciales, hora y doble check; una órbita de nodos para «lo que haces vuelve a ti», y baldosas con íconos de trazo fino. Los nombres de las personas son inventados y genéricos.
+- **Profundidad:** el fondo oscuro lleva luz de azul luz, una viñeta suave y grano fino (6 %), sin formas decorativas.
+- **Movimiento:** las palabras entran cuando Gio las dice, con máscara o desenfoque (expo.out, 0,6 s), y salen rápido. Cada plano lleva un acercamiento lento (3 %). Las transiciones son por empuje, barrido de luz o zoom a través, nunca con un fundido simple entre planos. El detalle técnico está en el sistema de cristal (`marco.md` y `movimiento.md`).
+- **Planos con cámara:** hay tres planos base. Cámara completa para el gancho y las frases fuertes, pantalla dividida (cámara arriba, gráfico abajo) y gráfico con la cámara en una tarjeta de 300 × 400 con aro Brasa. Se cambia de plano cada 3 a 6 s, en los golpes de la voz.
+- **Sin nombre ni marca por defecto:** el nombre público (Gio Moreno) y el logo de BeCoach no van en los reels, porque la cuenta ya los muestra. Se agregan solo si Gio lo pide para una pieza.
+- **Proceso:** guion y transcripción con tiempos, luego 3 o 4 style frames y después el storyboard. Solo cuando Gio aprueba el storyboard se anima, se renderiza y se revisan los cuadros. Nada se anima sin storyboard aprobado.
 
 ## Tarjeta de presentación
 
@@ -483,7 +499,7 @@ Así pasa cada color viejo a la paleta nueva. Brasa no cambia.
 
 Las clases ya dictadas (001 a 006) conservan su estilo tierra.
 
-# Paleta BeCoach (manual v2.3)
+# Paleta BeCoach (manual v2.4)
 
 Manual completo: https://marca.becoach.pro · tokens: https://marca.becoach.pro/tokens/tokens.json
 

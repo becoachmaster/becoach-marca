@@ -1,5 +1,26 @@
 # Cambios del manual de marca
 
+## 2.4 · 2026-12-02
+
+Reels y video vertical, sistema v2 (editado en Claude Design e importado aquí). Gio lo aprobó sobre el storyboard del reel
+«Tu equipo es tu reflejo»: https://claude.ai/artifact/U6iLzqU2kjUQe2w36TEWP3
+
+- **Retícula vertical:** márgenes de 96 px, 6 columnas de 128 + 24, alineación al borde izquierdo o al eje central.
+- **Escala tipográfica `reel-*`** (tokens nuevos en el grupo «Reels y video vertical»): display 164, titular 112, apoyo 64,
+  cuerpo 40, interfaz 34, meta 26 y subtítulos 54.
+- **Ritmo de luz:** máximo dos planos seguidos con el mismo fondo y 6 s de azul sin un cambio (cámara, claro o panel blanco).
+  Sobre azul, los paneles de interfaz van en blanco: nunca azul sobre azul.
+- **Componentes de interfaz reales** (tabla comparativa, chat, órbita), grano y viñeta, transiciones por empuje, barrido o zoom.
+- **Sin nombre ni marca por defecto** en los reels (decisión de Gio).
+- **Storyboard antes de animar:** guion → style frames → storyboard aprobado → animación → render.
+- `sombra-oscuro` corregida en Claude Design a `rgba(5,8,18,0.55)` (pendiente desde la 2.3); aquí ya estaba bien.
+
+Aplicado ese día en:
+- `becoach-platform/packages/cristal` (`marco.md`, `movimiento.md`, `movimiento.js`, `cristal.css`) y su copia en
+  clases-a-contenido (`sincronizar.py`).
+- clases-a-contenido: paso de storyboard en la skill y plantillas nuevas `tabla`, `chat` y `orbita`.
+- Hoja de estilo de video en Claude Design: cuadros del sistema v2.
+
 ## 2.3 · 2026-11-27
 
 Precisiones de Gio para reels y videos (editadas en Claude Design e importadas aquí; solo texto, sin tokens nuevos).

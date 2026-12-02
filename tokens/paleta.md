@@ -1,5 +1,5 @@
 <!-- Generado por scripts/construir.py desde tokens/tokens.json. No lo edites a mano. -->
-# Paleta BeCoach (manual v2.3)
+# Paleta BeCoach (manual v2.4)
 
 Manual completo: https://marca.becoach.pro · tokens: https://marca.becoach.pro/tokens/tokens.json
 

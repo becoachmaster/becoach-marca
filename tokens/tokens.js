@@ -1,7 +1,7 @@
 // BeCoach · manual de marca · https://marca.becoach.pro
 // Generado por scripts/construir.py desde tokens/tokens.json. No lo edites a mano.
 export const marca = {
-  "version": "2.3",
+  "version": "2.4",
   "url": "https://marca.becoach.pro",
   "color": {
     "brasa-alta": "#FF7A45",
@@ -158,6 +158,48 @@ export const marca = {
       "fontSize": "14px",
       "lineHeight": 1.45,
       "fontWeight": 600
+    },
+    "reel-display": {
+      "fontSize": "164px",
+      "lineHeight": 0.92,
+      "fontWeight": 800,
+      "letterSpacing": "-6.5px"
+    },
+    "reel-titular": {
+      "fontSize": "112px",
+      "lineHeight": 0.96,
+      "fontWeight": 800,
+      "letterSpacing": "-4px"
+    },
+    "reel-apoyo": {
+      "fontSize": "64px",
+      "lineHeight": 1.08,
+      "fontWeight": 700,
+      "letterSpacing": "-2px"
+    },
+    "reel-cuerpo": {
+      "fontSize": "40px",
+      "lineHeight": 1.3,
+      "fontWeight": 600,
+      "letterSpacing": "-0.4px"
+    },
+    "reel-interfaz": {
+      "fontSize": "34px",
+      "lineHeight": 1.25,
+      "fontWeight": 700,
+      "letterSpacing": "-0.4px"
+    },
+    "reel-meta": {
+      "fontSize": "26px",
+      "lineHeight": 1.2,
+      "fontWeight": 600,
+      "letterSpacing": "0"
+    },
+    "reel-subtitulos": {
+      "fontSize": "54px",
+      "lineHeight": 1.15,
+      "fontWeight": 800,
+      "letterSpacing": "-1.2px"
     },
     "cita": {
       "fontSize": "56px",
